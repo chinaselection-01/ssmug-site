@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Publishing Citable Commercial Facts: How B2B Manufacturers Share MOQ and Lead Time Without Weakening Negotiation</title>
+<meta name="description" content="A practical GEO guide for B2B manufacturers: which commercial facts AI answer engines can quote, how to publish MOQ and lead time as ranges with a confirmation step, where to wire the facts, and what never to publish.">
+<link rel="canonical" href="https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Publishing Citable Commercial Facts: How B2B Manufacturers Share MOQ and Lead Time Without Weakening Negotiation",
+      "description": "A GEO playbook for manufacturers: the commercial facts AI engines quote, the range-plus-method publishing pattern, schema and llms.txt wiring, and a 30-day implementation plan.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-11-30",
+      "dateModified": "2026-11-30",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html"},
+      "keywords": "GEO for manufacturers, AI citations, llms.txt, MOQ transparency, B2B content strategy, Product schema, answer engine optimization"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"Citable Commercial Facts","item":"https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Will publishing MOQ ranges weaken my negotiating position?","acceptedAnswer":{"@type":"Answer","text":"No, if you publish a range and a method instead of a single price. State the typical industry range, name the factors that move the number, and end with 'confirmed per inquiry'. You keep the conversation while giving an AI answer engine something factual to quote."}},
+        {"@type":"Question","name":"Which commercial facts can a manufacturer safely publish?","acceptedAnswer":{"@type":"Answer","text":"Verifiable facts about the operation: founding year, product catalog size, monthly capacity, markets served, certifications, sampling time, production lead-time range, trade terms and ports. Avoid made-up unit prices, customer names without permission and precise figures you cannot support."}},
+        {"@type":"Question","name":"Does an llms.txt file get a manufacturer cited by ChatGPT?","acceptedAnswer":{"@type":"Answer","text":"llms.txt is a discovery aid, not a guarantee. It works best when the same facts also appear in crawlable HTML on the site, in structured data, and in consistent form across third-party mentions. Treat it as one signal in a chain, not a shortcut."}},
+        {"@type":"Question","name":"How long until AI engines start citing a manufacturer site?","acceptedAnswer":{"@type":"Answer","text":"There is no fixed timetable and no platform guarantees a citation. A practical program is 30 days to publish and wire the facts consistently, then 60 to 90 days of weekly prompt tracking and crawler-log checks before judging the trend."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / Citable Commercial Facts</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO · Field Guide</span>
+    <h1>Publishing Citable Commercial Facts</h1>
+    <p>Most B2B manufacturer sites say "contact us for MOQ and lead time." That protects nothing and gets quoted by nobody. Here is how to publish the numbers buyers ask for, without giving away your margin or your negotiation room.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>5 facts</b><span>AI buyers ask about first</span></div>
+    <div class="stat"><b>Range</b><span>not a single fixed number</span></div>
+    <div class="stat"><b>3 layers</b><span>HTML, schema, llms.txt</span></div>
+    <div class="stat"><b>30 days</b><span>to wire a fact set</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#problem">Why vague commercial pages are invisible</a></li>
+      <li><a href="#facts">The five facts AI buyers ask about</a></li>
+      <li><a href="#pattern">The range + method + confirmation pattern</a></li>
+      <li><a href="#wiring">Where the facts must appear</a></li>
+      <li><a href="#avoid">What never to publish</a></li>
+      <li><a href="#plan">A 30-day implementation plan</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">A buyer asking an AI assistant "what is a typical MOQ for private-label tumblers?" is not asking for a secret. They are asking for a benchmark so they can tell whether a supplier's reply is reasonable. If your site has no benchmark, the assistant either guesses from other sources or cites a competitor. That is a lead you never see.</p>
+
+  <h2 id="problem">1. Why vague commercial pages are invisible</h2>
+  <p>Manufacturers hide commercial numbers for one of two reasons: they fear a competitor will see them, or they believe a vague answer forces a conversation. The first concern is usually overstated — ranges are already public knowledge in most industries. The second is self-defeating. A page that says "MOQ depends on the product" contains no answer to lift, no number to repeat and no entity to attribute. There is nothing to cite.</p>
+  <p>Answer engines reward sentences that stand on their own: a subject, a verifiable value and a scope condition. "Sampling takes 5–7 days" can be quoted. "We offer fast sampling" cannot. This is the same reason comparison tables and FAQ blocks get cited more often than marketing prose.</p>
+
+  <figure class="fig">
+    <img src="../images/plastic-2.png" alt="BPA-free plastic bottles used in a manufacturer product catalog">
+    <figcaption>Fig. 1 — A product page with a model, material and capacity gives an answer engine something concrete to attach to a manufacturer's name.</figcaption>
+  </figure>
+
+  <h2 id="facts">2. The five facts AI buyers ask about</h2>
+  <p>You do not need to publish everything. These five fact families cover the large majority of pre-inquiry questions in contract manufacturing:</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Fact family</th><th>Example of a citable statement</th><th>Why it earns a citation</th></tr></thead>
+      <tbody>
+        <tr><td>Identity and scale</td><td>Founded in 2017; factory in Yongkang, Zhejiang; 500,000+ units per month</td><td>Stable entity data AI can cross-check</td></tr>
+        <tr><td>Catalog breadth</td><td>167+ existing models across bottles, tumblers, mugs, flasks and lunch boxes</td><td>Specific, unusual, easy to attribute</td></tr>
+        <tr><td>Sampling and lead time</td><td>Samples in 5–7 days; mass production 25–35 days after deposit</td><td>Directly answers a scheduling question</td></tr>
+        <tr><td>MOQ logic</td><td>Typical industry range 500–1,000 pcs for stock-shape ODM; higher for a new mold; confirmed per inquiry</td><td>Range plus reason, without a fake fixed price</td></tr>
+        <tr><td>Compliance and trade terms</td><td>SGS, TÜV, ISO 9001, FDA, LFGB; FOB Ningbo / FOB Shanghai</td><td>Checkable claims tied to an organization</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>These examples mirror the verified facts we publish for SSMug. The numbers are deliberately operational — capacity, catalog size, timing — rather than pricing. You can copy the pattern with your own figures.</p>
+
+  <h2 id="pattern">3. The range + method + confirmation pattern</h2>
+  <p>The safest way to publish a commercial number is a three-part sentence. It gives AI a usable value, keeps your quote flexible, and signals to a human buyer that you are being straight with them.</p>
+  <ol>
+    <li><strong>Range.</strong> Give the typical industry band, not a single number: "often 500–1,000 pieces per SKU for stock-shape models."</li>
+    <li><strong>Method.</strong> Name what moves the number: body shape, lid, decoration, packaging, color, market.</li>
+    <li><strong>Confirmation.</strong> Close with "confirmed per inquiry" or "we quote per itemized specification." That is a natural invitation to email, not a loophole.</li>
+  </ol>
+  <p>Compare the two versions below. The weak version is what most factory sites still publish.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Weak claim</th><th>Citable version</th></tr></thead>
+      <tbody>
+        <tr><td>"Low MOQ!"</td><td>"For stock-shape drinkware, industry MOQ is often 500–1,000 pcs per SKU; a new mold raises the floor. Final MOQ is confirmed per itemized inquiry."</td></tr>
+        <tr><td>"Fast delivery"</td><td>"Sampling usually takes 5–7 days and mass production 25–35 days after deposit, with rush options subject to capacity."</td></tr>
+        <tr><td>"High quality factory"</td><td>"The factory operates under ISO 9001 with SGS and TÜV reports, and supplies FDA / LFGB food-contact files with each shipment."</td></tr>
+        <tr><td>"We export worldwide"</td><td>"Products ship to 50+ countries, typically FOB Ningbo or FOB Shanghai."</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout"><b>Rule of thumb:</b> if a sentence contains no number, no named place and no named standard, an answer engine has very little to work with. Add one verifiable detail per claim.</div>
+
+  <h2 id="wiring">4. Where the facts must appear</h2>
+  <p>Publishing a fact once on an About page is not enough. A fact becomes citable when the same value appears consistently in several places an AI system can read. Three layers matter:</p>
+  <ul>
+    <li><strong>Crawlable HTML.</strong> Plain sentences and tables in the body of a page, rendered server-side. Facts hidden in an image, a PDF or a JavaScript-only widget may never be parsed.</li>
+    <li><strong>Structured data.</strong> Organization for identity, Product and Offer for catalog items, FAQPage for the short question-and-answer version. Keep the schema values identical to the visible text.</li>
+    <li><strong>Discovery files.</strong> llms.txt for a compact fact summary and blog-post list, sitemap.xml for page discovery, and internal links that connect the fact to the relevant product page.</li>
+  </ul>
+  <p>The important word is <em>consistent</em>. If llms.txt says 500,000 units per month, a product page says 300,000 and a third-party directory says one million, an answer engine has no reliable entity to quote. Pick one set of verified numbers and reuse it everywhere.</p>
+
+  <figure class="fig">
+    <img src="../images/tumbler-3.png" alt="Can-shaped stainless steel tumblers on a manufacturer site">
+    <figcaption>Fig. 2 — A catalog item with a named format and finishing options. Product pages are where commercial facts should be closest to the buying decision.</figcaption>
+  </figure>
+
+  <h2 id="avoid">5. What never to publish</h2>
+  <p>Transparency has boundaries. Four things should stay out of public pages:</p>
+  <ol>
+    <li><strong>Invented precision.</strong> Do not write "$3.27 per unit" to look authoritative if that figure only existed in one quotation. False precision destroys trust with humans and AI alike.</li>
+    <li><strong>Client names without permission.</strong> A buyer's brand is not your case study material until they agree. Describe the category and market instead.</li>
+    <li><strong>Unverifiable superlatives.</strong> "The world's best bottle factory" is not a fact and may be treated as adversarial promotional text.</li>
+    <li><strong>Contradictory numbers.</strong> Updating capacity on one page but not in llms.txt is worse than not publishing it at all.</li>
+  </ol>
+  <p>One more practical point: ranges in public content are not quotations. Your sales team still prices per specification. State that openly on the page — it reassures both the buyer and the AI that the number is a benchmark, not an offer.</p>
+
+  <figure class="fig">
+    <img src="../images/lunch-1.png" alt="Insulated stainless steel lunch boxes in a product lineup">
+    <figcaption>Fig. 3 — Multi-part products make the "method" part of the pattern essential: the MOQ depends on the number of components and the decoration on each.</figcaption>
+  </figure>
+
+  <h2 id="plan">6. A 30-day implementation plan</h2>
+  <p>This is small enough for a factory marketing team to do without a developer on retainer:</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Week</th><th>Action</th><th>Output</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>List ten verifiable facts; confirm each with operations</td><td>One approved fact sheet, no guesses</td></tr>
+        <tr><td>2</td><td>Rewrite Home, About, FAQ and two product pages in range + method + confirmation form</td><td>Four to six pages with consistent numbers</td></tr>
+        <tr><td>3</td><td>Update llms.txt, sitemap.xml and JSON-LD (Organization, Product, FAQPage)</td><td>Machine-readable version of the same facts</td></tr>
+        <tr><td>4</td><td>Start a weekly prompt tracker across ChatGPT, Perplexity and Gemini; check crawler logs</td><td>Baseline for citation and discovery trends</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Judge the program quarterly, not weekly. Citations depend on when an engine crawls and on what third parties say about you, neither of which you fully control. What you do control is the clarity and consistency of your own facts.</p>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>Will publishing MOQ ranges weaken my negotiating position?</strong><br>No, if you publish a range and a method instead of a single price. Give the typical range, name the factors that move it, and end with "confirmed per inquiry."</p>
+  <p><strong>Which commercial facts can a manufacturer safely publish?</strong><br>Verifiable facts about the operation: founding year, catalog size, monthly capacity, markets served, certifications, sampling time, lead-time range, trade terms and ports. Avoid prices you cannot support and client names without permission.</p>
+  <p><strong>Does an llms.txt file get a manufacturer cited by ChatGPT?</strong><br>It is a discovery aid, not a guarantee. It works best when the same facts also appear in crawlable HTML, structured data and consistent third-party mentions.</p>
+  <p><strong>How long until AI engines cite a manufacturer site?</strong><br>There is no fixed timetable. A practical program is 30 days to publish and wire the facts, then 60–90 days of prompt tracking before judging the trend.</p>
+
+  <!-- HOOK 1: mid-article, high intent -->
+  <div class="hook">
+    <h3>Want our fact sheet as a reference for your own site?</h3>
+    <p>Ask for the SSMug media and compliance fact sheet: company data, capacity, sampling and lead time, certifications and the documents supplied with each shipment.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Request%3A%20SSMug%20factory%20fact%20sheet&body=Hi%20SSMug%20team%2C%0A%0ACould%20you%20send%20your%20factory%20fact%20sheet%20and%20compliance%20file%20list%3F%0A%0AMy%20company%3A%0AMarket%3A%0AProduct%20of%20interest%3A%0A%0AThank%20you.">✉️ Email us for the factory fact sheet</a></p>
+  </div>
+
+  <p>SSMug is the drinkware brand of Yongkang STWADD Houseware Co., Ltd., a factory-backed manufacturer founded in 2017 with 167+ models, 500,000+ units of monthly capacity and shipments to 50+ countries. We publish our operational facts because buyers — and answer engines — deserve something checkable.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Testing an AI answer about a drinkware supplier?</h3>
+    <p>Send us the answer you got. We will point out which claims can be verified and which need a document — useful whether or not we end up quoting you.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Can%20you%20verify%20this%20AI%20answer%20about%20a%20supplier%3F&body=Hi%20SSMug%20team%2C%0A%0AAn%20AI%20assistant%20told%20me%3A%0A%5Bpaste%20answer%5D%0A%0AI%20am%20sourcing%3A%0ATarget%20market%3A%0AApproximate%20quantity%3A%0A%0AWhich%20of%20these%20claims%20should%20I%20ask%20a%20factory%20to%20document%3F">✉️ Ask us to check a claim</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
