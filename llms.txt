@@ -119,6 +119,8 @@
 
 - https://ssmug.com/blog/insulated-lunch-box-food-container-buyer-guide.html — buyer's guide to insulated lunch boxes and food containers: compartment layouts, gasket and leak-test protocol, food-contact documents part by part, decoration, MOQ, lead time and a paste-in PO spec block
 - https://ssmug.com/blog/google-ai-overviews-b2b-manufacturers.html — GEO field guide for B2B manufacturers: how Google AI Overviews choose sources, the five-block citable page structure, entity and schema signals, measurement methods and a 60-day pilot
+- https://ssmug.com/blog/201-vs-304-stainless-steel-drinkware-buyer-guide.html — buyer's guide to 201 vs 304 stainless steel in drinkware: composition, corrosion behavior, food-contact documents, XRF verification and a paste-in PO steel specification
+- https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html — GEO guide for B2B manufacturers: which commercial facts AI answer engines quote, the range + method + confirmation pattern, HTML/schema/llms.txt wiring and a 30-day plan
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
