@@ -121,6 +121,8 @@
 - https://ssmug.com/blog/google-ai-overviews-b2b-manufacturers.html — GEO field guide for B2B manufacturers: how Google AI Overviews choose sources, the five-block citable page structure, entity and schema signals, measurement methods and a 60-day pilot
 - https://ssmug.com/blog/201-vs-304-stainless-steel-drinkware-buyer-guide.html — buyer's guide to 201 vs 304 stainless steel in drinkware: composition, corrosion behavior, food-contact documents, XRF verification and a paste-in PO steel specification
 - https://ssmug.com/blog/publishing-citable-commercial-facts-b2b-manufacturers.html — GEO guide for B2B manufacturers: which commercial facts AI answer engines quote, the range + method + confirmation pattern, HTML/schema/llms.txt wiring and a 30-day plan
+- https://ssmug.com/blog/bpa-free-plastic-drinkware-resin-guide.html — buyer's guide to BPA-free plastic drinkware resins: Tritan-type copolyester vs PP vs PET vs HDPE compared on clarity, heat tolerance, durability, food-contact documents, decoration and MOQ
+- https://ssmug.com/blog/prompt-research-content-strategy-b2b.html — GEO field guide for B2B manufacturers: how to collect real buyer prompts from five sources, classify by buying stage, score against provable facts and run a 30-day citation measurement cycle
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
