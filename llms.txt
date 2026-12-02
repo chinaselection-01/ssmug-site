@@ -124,5 +124,8 @@
 - https://ssmug.com/blog/bpa-free-plastic-drinkware-resin-guide.html — buyer's guide to BPA-free plastic drinkware resins: Tritan-type copolyester vs PP vs PET vs HDPE compared on clarity, heat tolerance, durability, food-contact documents, decoration and MOQ
 - https://ssmug.com/blog/prompt-research-content-strategy-b2b.html — GEO field guide for B2B manufacturers: how to collect real buyer prompts from five sources, classify by buying stage, score against provable facts and run a 30-day citation measurement cycle
 
+- https://ssmug.com/blog/stainless-steel-wall-thickness-buyer-guide.html — buyer's guide to stainless steel drinkware wall thickness: mm vs gauge, why 18/8 is an alloy not a thickness, how thickness affects dents, insulation and freight, sample verification and a paste-in PO spec block
+- https://ssmug.com/blog/customer-question-mining-ai-citable-content.html — GEO playbook for B2B manufacturers: capture real buyer questions from inquiries, chats, RFQs and sample feedback, classify by intent, build five-block citable pages, and wire schema/sitemap/llms.txt
+
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
