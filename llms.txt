@@ -126,6 +126,8 @@
 
 - https://ssmug.com/blog/stainless-steel-wall-thickness-buyer-guide.html — buyer's guide to stainless steel drinkware wall thickness: mm vs gauge, why 18/8 is an alloy not a thickness, how thickness affects dents, insulation and freight, sample verification and a paste-in PO spec block
 - https://ssmug.com/blog/customer-question-mining-ai-citable-content.html — GEO playbook for B2B manufacturers: capture real buyer questions from inquiries, chats, RFQs and sample feedback, classify by intent, build five-block citable pages, and wire schema/sitemap/llms.txt
+- https://ssmug.com/blog/drinkware-handle-carry-loop-sourcing-guide.html — buyer's guide to drinkware handles and carry loops: five families, attachment failure modes, food-contact boundaries, MOQ and freight impact, and a paste-in PO spec block
+- https://ssmug.com/blog/internal-linking-ai-citations-b2b-manufacturers.html — GEO playbook for B2B manufacturers: how internal links shape discovery, hierarchy and context, plus a 30-day link-audit workflow
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
