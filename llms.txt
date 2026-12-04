@@ -128,6 +128,8 @@
 - https://ssmug.com/blog/customer-question-mining-ai-citable-content.html — GEO playbook for B2B manufacturers: capture real buyer questions from inquiries, chats, RFQs and sample feedback, classify by intent, build five-block citable pages, and wire schema/sitemap/llms.txt
 - https://ssmug.com/blog/drinkware-handle-carry-loop-sourcing-guide.html — buyer's guide to drinkware handles and carry loops: five families, attachment failure modes, food-contact boundaries, MOQ and freight impact, and a paste-in PO spec block
 - https://ssmug.com/blog/internal-linking-ai-citations-b2b-manufacturers.html — GEO playbook for B2B manufacturers: how internal links shape discovery, hierarchy and context, plus a 30-day link-audit workflow
+- https://ssmug.com/blog/dishwasher-safe-drinkware-b2b-verification-guide.html — buyer's guide to verifying dishwasher-safe drinkware claims: which components fail, test evidence to request, and how to scope the claim in a PO
+- https://ssmug.com/blog/core-web-vitals-ai-citations-manufacturers.html — GEO technical baseline for manufacturers: what Core Web Vitals do and do not mean for AI citations, server-rendered facts, image weight and a 30-day sprint
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
