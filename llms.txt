@@ -130,6 +130,8 @@
 - https://ssmug.com/blog/internal-linking-ai-citations-b2b-manufacturers.html — GEO playbook for B2B manufacturers: how internal links shape discovery, hierarchy and context, plus a 30-day link-audit workflow
 - https://ssmug.com/blog/dishwasher-safe-drinkware-b2b-verification-guide.html — buyer's guide to verifying dishwasher-safe drinkware claims: which components fail, test evidence to request, and how to scope the claim in a PO
 - https://ssmug.com/blog/core-web-vitals-ai-citations-manufacturers.html — GEO technical baseline for manufacturers: what Core Web Vitals do and do not mean for AI citations, server-rendered facts, image weight and a 30-day sprint
+- https://ssmug.com/blog/vacuum-sealing-getters-drinkware-buyer-guide.html — buyer's guide to vacuum-bottle construction: double wall, tailed vs tailless sealing, the getter, weld integrity, helium leak testing and a paste-in PO spec block
+- https://ssmug.com/blog/sku-model-numbers-ai-citations-manufacturers.html — GEO playbook for B2B manufacturers: turning SKU and model numbers into AI-citable entities with stable URLs, sku/mpn/gtin schema, fact tables and consistent naming
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
