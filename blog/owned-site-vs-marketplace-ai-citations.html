@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Owned Website vs Marketplace Listing: What AI Engines Actually Cite</title>
+<meta name="description" content="A GEO field guide for B2B manufacturers: what AI engines can read from an owned site versus a marketplace listing, and how to structure specs, schema, sitemap and llms.txt so product facts are quotable.">
+<link rel="canonical" href="https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Owned Website vs Marketplace Listing: What AI Engines Actually Cite",
+      "description": "A field guide to the mechanical differences between marketplace listings and owned B2B sites in AI search, with a citable page structure and a 30-day pilot.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-07",
+      "dateModified": "2026-12-07",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html"},
+      "keywords": "GEO, AI citations, B2B marketplace SEO, llms.txt, Product schema, manufacturer website, answer engines"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"Owned Website vs Marketplace Listing","item":"https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Do AI engines cite marketplace listings?","acceptedAnswer":{"@type":"Answer","text":"Yes, they can. We are not aware of published evidence that answer engines categorically exclude marketplaces. The practical issue is control: you cannot change a platform's robots.txt, markup, rendering or URL structure, so you cannot fix a page that is hard to parse."}},
+        {"@type":"Question","name":"Should a manufacturer remove marketplace listings?","acceptedAnswer":{"@type":"Answer","text":"No. Marketplaces are useful for discovery and transactional traffic. Use them for availability and use your own site for the deep, quotable facts: full specifications, test methods, comparisons, FAQ and documented company details."}},
+        {"@type":"Question","name":"Which structured data should a B2B product page use?","acceptedAnswer":{"@type":"Answer","text":"Product with stable sku or mpn identifiers, Offer only where you can stand behind the stated commercial terms, FAQPage matching the visible questions, BreadcrumbList, and an Organization entity with consistent sameAs links."}},
+        {"@type":"Question","name":"How quickly will an AI engine start citing the page?","acceptedAnswer":{"@type":"Answer","text":"There is no guaranteed timeline and no public promise from the engine providers. Run a fixed prompt set weekly for 30 days, log which sources are cited and adjust the pages that never appear. Treat it as measurement, not a scheduled outcome."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / Owned Site vs Marketplace</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO Field Guide · 2026</span>
+    <h1>Owned Website vs Marketplace Listing: What AI Engines Actually Cite</h1>
+    <p>A marketplace storefront and your own site play different roles in AI search. Here is what a crawler can read from each, and how to make your product facts quotable without inventing claims.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>167+</b><span>documented stock models</span></div>
+    <div class="stat"><b>500K+</b><span>units / month capacity</span></div>
+    <div class="stat"><b>5–7 days</b><span>sampling window</span></div>
+    <div class="stat"><b>Ningbo / Shanghai</b><span>FOB ports quoted</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#honest">The honest answer: no blanket preference</a></li>
+      <li><a href="#chain">What an engine needs from any page</a></li>
+      <li><a href="#diff">Owned site versus marketplace: the real differences</a></li>
+      <li><a href="#blocks">Five blocks of a citable product page</a></li>
+      <li><a href="#wiring">Wiring: schema, sitemap, llms.txt and links</a></li>
+      <li><a href="#split">What to publish on each surface</a></li>
+      <li><a href="#pilot">A 30-day pilot you can actually run</a></li>
+      <li><a href="#mistakes">Five mistakes that waste the effort</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Manufacturers often ask which channel "counts" for AI search. That is the wrong question. A citation happens when a page is discoverable, fetchable, parseable and attributable to a source an engine is willing to name. This guide looks at which surface gives you control over those four steps, and what to put there.</p>
+
+  <h2 id="honest">1. The honest answer: no blanket preference</h2>
+  <p>Start with a claim we can defend. We are not aware of published evidence from ChatGPT, Perplexity, Gemini or Google that says answer engines categorically prefer owned websites over marketplaces, or the reverse. Marketplace pages do get cited, especially for questions framed around price, availability and comparisons of listed products. Owned sites tend to show up when the question needs depth: specifications, test methods, compliance documents, manufacturer identity and "how to choose" guidance.</p>
+  <p>The reason to invest in your own site is not a secret ranking rule. It is <strong>control</strong>. You decide the HTML, the URL, the schema, the robots.txt rules and the wording of the facts. On a marketplace, the platform decides all of those things.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-3.png" alt="Stainless steel water bottles used to explain owned-site product pages" loading="lazy">
+    <figcaption>Fig. 1 — A factory product page can carry the full specification, not just a listing title and a price. Depth is what gives an engine something precise to quote.</figcaption>
+  </figure>
+
+  <h2 id="chain">2. What an engine needs from any page</h2>
+  <p>Reduce AI visibility to a chain with four links:</p>
+  <ul>
+    <li><strong>Discover.</strong> The page must be in a sitemap, linked from somewhere crawlable, or already known to the engine.</li>
+    <li><strong>Fetch.</strong> Robots rules must allow the AI crawler, and the page must be reachable without a login.</li>
+    <li><strong>Parse.</strong> The important facts must exist in server-rendered HTML. If capacity, materials or MOQ only appear after JavaScript runs, a text extractor may never see them.</li>
+    <li><strong>Attribute.</strong> The engine needs a stable source name and URL to quote. A clear publisher entity, a dated page and consistent product identifiers help.</li>
+  </ul>
+  <p>Break any one link and the page cannot be cited, regardless of which domain it lives on. That is why surface choice matters less than page mechanics.</p>
+
+  <div class="callout"><b>Rule of thumb:</b> a marketplace listing is good at saying a product exists; your own site is where you explain what it is. Put the quotable facts on the surface you control, and keep the two surfaces consistent.</div>
+
+  <h2 id="diff">3. Owned site versus marketplace: the real differences</h2>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Factor</th><th>Marketplace listing</th><th>Owned product page</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Crawl access</td><td>Platform robots.txt governs all sellers</td><td>You set the rules for AI crawlers</td><td>A blocked bot cannot fetch the page</td></tr>
+        <tr><td>Rendering</td><td>Often JavaScript-heavy templates</td><td>Server-rendered facts by default</td><td>Plain HTML is easier to parse reliably</td></tr>
+        <tr><td>URL stability</td><td>IDs and campaign parameters can change</td><td>A stable, descriptive slug you control</td><td>Citations point to durable addresses</td></tr>
+        <tr><td>Structured data</td><td>Platform-controlled, rarely seller-editable</td><td>Product, Offer, FAQPage, BreadcrumbList</td><td>Schema makes facts explicit</td></tr>
+        <tr><td>Specification depth</td><td>Templated fields, short descriptions</td><td>Full tables, test methods, boundaries</td><td>Engines quote specifics, not adjectives</td></tr>
+        <tr><td>Commercial facts</td><td>Platform pricing and stock may be stale</td><td>Indicative ranges with a confirmation path</td><td>Avoids false precision</td></tr>
+        <tr><td>llms.txt / sitemap</td><td>Not editable by the seller</td><td>Fully editable</td><td>Direct discovery hints for crawlers</td></tr>
+        <tr><td>Original evidence</td><td>Rarely published</td><td>Factory photos, test protocols, case studies</td><td>Provenance makes a source more useful</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>None of this means a marketplace is bad. It means a marketplace listing is a poor place to fix a parsing problem you do not own. Use the surface that lets you fix it.</p>
+
+  <div class="hook">
+    <h3>Want one of your SKUs structured the way a bot can read it?</h3>
+    <p>Send us a model number. We will reply with the fact table, question headline and metadata pattern we use for our own pages — no obligation, and no fake price data.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Structure%20one%20SKU%20for%20AI%20search&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20to%20see%20how%20you%20structure%20a%20product%20page%20for%20AI%20search.%0A%0A-%20Product%20or%20SKU%3A%0A-%20Target%20market%3A%0A-%20Questions%20buyers%20ask%20most%3A%0A%0APlease%20share%20your%20fact-table%20and%20metadata%20pattern.">✉️ Send a SKU to structure</a></p>
+  </div>
+
+  <figure class="fig">
+    <img src="../images/tumbler-2.png" alt="Insulated tumblers used to illustrate citable product facts" loading="lazy">
+    <figcaption>Fig. 2 — For a tumbler, citable facts include capacity, lid family, gasket material, finish and the evidence behind each claim — not just a marketing adjective.</figcaption>
+  </figure>
+
+  <h2 id="blocks">4. Five blocks of a citable product page</h2>
+  <p>A page an engine can quote has a predictable shape. Use the same five blocks for every model and the pattern becomes an entity signal over time.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Block</th><th>What to write</th><th>Example for a 20 oz tumbler</th></tr></thead>
+      <tbody>
+        <tr><td>Question headline</td><td>Phrase the H2 as the question a buyer actually types</td><td>"Which lid options are available for a 20 oz insulated tumbler?"</td></tr>
+        <tr><td>Direct answer</td><td>60–80 words with numbers, first, before any background</td><td>List straw, slide, flip and screw lids, with gasket material and cleaning notes</td></tr>
+        <tr><td>Fact table</td><td>Put specs in a real HTML table with units</td><td>Capacity, wall material, lid options, finish, MOQ range</td></tr>
+        <tr><td>Boundaries</td><td>State what is typical and what must be confirmed</td><td>"MOQ figures are industry-typical ranges; confirm per inquiry"</td></tr>
+        <tr><td>Source and next step</td><td>Name the manufacturer, date the page, offer one low-friction contact path</td><td>SSMug, Yongkang STWADD, updated date, mailto link</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Nothing in that structure requires exaggeration. In fact, exaggeration defeats it: a page that claims a precise price for a product that is quoted per inquiry creates a conflict the engine has to resolve, and it may resolve it against you.</p>
+
+  <h2 id="wiring">5. Wiring: schema, sitemap, llms.txt and links</h2>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Asset</th><th>What to do</th><th>Where</th></tr></thead>
+      <tbody>
+        <tr><td>Product / Offer schema</td><td>Stable sku or mpn, material, identifiers; include Offer only for terms you can honour</td><td>Product page JSON-LD</td></tr>
+        <tr><td>FAQPage schema</td><td>Match the questions and answers exactly as they appear visibly</td><td>Product or guide page JSON-LD</td></tr>
+        <tr><td>BreadcrumbList + Organization</td><td>One consistent company entity and sameAs links across all pages</td><td>Site-wide JSON-LD</td></tr>
+        <tr><td>sitemap.xml</td><td>List every product and guide URL once, with a sensible change frequency</td><td>Root sitemap</td></tr>
+        <tr><td>llms.txt</td><td>One descriptive line per product family, linking to the canonical page</td><td>Root llms.txt</td></tr>
+        <tr><td>Internal links</td><td>Hub page to model pages to guides, with descriptive anchor text</td><td>Navigation and article body</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Validate the JSON-LD, keep model names identical across every surface, and check that the robots.txt file actually allows the AI crawlers you care about. Blocking them at the root and then adding schema to a page is wasted work.</p>
+
+  <figure class="fig">
+    <img src="../images/plastic-1.png" alt="Plastic drinkware products used to explain consistent product naming" loading="lazy">
+    <figcaption>Fig. 3 — Consistent naming across the owned site, marketplace listing and llms.txt helps an engine treat separate pages as one manufacturer and one product family.</figcaption>
+  </figure>
+
+  <h2 id="split">6. What to publish on each surface</h2>
+  <ul>
+    <li><strong>On the marketplace:</strong> accurate availability, core specifications and documents, identical model names and capacities. Keep it transactional.</li>
+    <li><strong>On your own site:</strong> the full specification table, the test method behind a claim, comparisons, FAQ, factory identity and case studies. This is where an engine finds something worth quoting.</li>
+    <li><strong>In llms.txt and sitemap:</strong> pointers to the canonical owned pages, not to every marketplace variant.</li>
+    <li><strong>Across both:</strong> one naming convention. If the same model is 20 oz on one surface and 600 ml on another without explanation, you have made the engine's job harder.</li>
+  </ul>
+  <p>For a manufacturer, the practical split is simple: marketplaces earn discovery, the owned site earns the citation. Do not try to make one do the other's job.</p>
+
+  <h2 id="pilot">7. A 30-day pilot you can actually run</h2>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Week</th><th>Action</th><th>What to check</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Pick three high-value SKUs and rebuild their owned pages with five blocks</td><td>Facts in HTML, not only in images</td></tr>
+        <tr><td>2</td><td>Add schema, sitemap entries, llms.txt lines and hub links</td><td>Validators pass; robots.txt allows AI crawlers</td></tr>
+        <tr><td>3</td><td>Run a fixed prompt set weekly in ChatGPT, Perplexity and Gemini</td><td>Log every citation with source URL and date</td></tr>
+        <tr><td>4</td><td>Rewrite the pages that never appear; re-run the same prompts</td><td>Compare before and after, keep only real changes</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Thirty days is enough to learn which pages are readable, not enough to guarantee citations. Keep the log; it becomes your most useful GEO asset.</p>
+
+  <h2 id="mistakes">8. Five mistakes that waste the effort</h2>
+  <ul>
+    <li><strong>Claiming engines ignore marketplaces.</strong> There is no public evidence for that claim; it makes your strategy fragile.</li>
+    <li><strong>Putting fake prices in Offer schema.</strong> A quote-based business should not publish a number it cannot honour.</li>
+    <li><strong>Hiding specs in JavaScript or images.</strong> If the text is not in the HTML, assume it was not read.</li>
+    <li><strong>Using compliance slogans as facts.</strong> Write "food-contact documentation available on request", not vague approval language.</li>
+    <li><strong>Never dating a page.</strong> An undated specification cannot signal freshness when a buyer asks what is current.</li>
+  </ul>
+
+  <h2 id="faq">9. FAQ</h2>
+  <p><strong>Do AI engines cite marketplace listings?</strong><br>Yes, they can. There is no published rule excluding them. The problem is that you cannot change a platform's crawl rules, rendering or markup, so you cannot repair a listing that is hard to parse.</p>
+  <p><strong>Should a manufacturer remove marketplace listings?</strong><br>No. Keep them for discovery and transactions. Put the deep, quotable facts on your own site: specifications, test methods, comparisons, FAQ and documented company details.</p>
+  <p><strong>Which structured data should a B2B product page use?</strong><br>Product with stable sku or mpn, Offer only where terms are real, FAQPage matching visible content, BreadcrumbList and a consistent Organization entity with sameAs links.</p>
+  <p><strong>How quickly will an AI engine start citing the page?</strong><br>There is no guaranteed timeline. Run a fixed prompt set weekly for 30 days, record which sources are cited, and treat the result as measurement rather than a scheduled outcome.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Want our product-data format or llms.txt example?</h3>
+    <p>We will send the exact fact-table and metadata pattern used on this site, plus a sample of how we describe MOQ and lead time without publishing false precision.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Request%20SSMug%20product%20data%20format&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20an%20example%20of%20your%20product%20data%20format.%0A%0A-%20Product%20family%20of%20interest%3A%0A-%20Target%20market%3A%0A-%20Language%20needed%3A%0A%0APlease%20send%20the%20fact-table%2C%20schema%20and%20llms.txt%20pattern.">✉️ Request the data format</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
