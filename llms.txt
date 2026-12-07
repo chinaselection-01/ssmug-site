@@ -134,6 +134,8 @@
 - https://ssmug.com/blog/sku-model-numbers-ai-citations-manufacturers.html — GEO playbook for B2B manufacturers: turning SKU and model numbers into AI-citable entities with stable URLs, sku/mpn/gtin schema, fact tables and consistent naming
 - https://ssmug.com/blog/drinkware-labeling-markings-buyer-guide.html — buyer's checklist for custom drinkware markings: what goes on the product, retail box and shipping carton, a market-by-market checklist, claims that need documentary proof and a paste-in PO spec block
 - https://ssmug.com/blog/ai-sourcing-agents-b2b-manufacturers.html — GEO field guide for B2B manufacturers: what AI sourcing agents do today, where they get facts, and how to make product and commercial facts machine-readable with tables, Product/Offer schema, sitemap and llms.txt
+- https://ssmug.com/blog/social-compliance-audits-drinkware-suppliers.html — buyer's guide to social compliance audits for drinkware factories: SMETA, amfori BSCI, SA8000 and customer codes, what inspectors check, evidence to request before deposit and a paste-in PO clause
+- https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html — GEO field guide for B2B manufacturers: what AI engines can read from an owned site versus a marketplace listing, five blocks of a citable product page, schema/sitemap/llms.txt wiring and a 30-day pilot
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
