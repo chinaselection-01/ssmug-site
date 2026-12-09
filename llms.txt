@@ -138,6 +138,8 @@
 - https://ssmug.com/blog/owned-site-vs-marketplace-ai-citations.html — GEO field guide for B2B manufacturers: what AI engines can read from an owned site versus a marketplace listing, five blocks of a citable product page, schema/sitemap/llms.txt wiring and a 30-day pilot
 - https://ssmug.com/blog/copper-lined-vacuum-bottles-buyer-guide.html — buyer's guide to copper and silver inner linings in vacuum bottles: where the lining sits, the three heat-transfer paths, copper vs silver vs unlined, how to verify a real lining with a cutaway and retention test, and a paste-in PO spec
 - https://ssmug.com/blog/faq-pages-ai-citations-after-rich-results.html — honest GEO guide for manufacturers: what Google's FAQ rich-result change did, what FAQPage schema still does, what AI engines actually quote, and the five-part answer block that earns attribution
+- https://ssmug.com/blog/reading-drinkware-test-reports-buyer-guide.html — buyer's guide to reading drinkware compliance documents: certificate vs report vs declaration, the five fields that make a report credible, part-by-part food-contact evidence, seven red flags and a paste-in PO clause
+- https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html — honest GEO guide for manufacturers: llms.txt vs llms-full.txt, what the proposal does and does not do, how it fits with sitemap.xml and robots.txt, and the page-level signals that actually earn AI citations
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
