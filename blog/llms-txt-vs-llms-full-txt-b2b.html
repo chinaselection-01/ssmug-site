@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>llms.txt vs llms-full.txt: What B2B Manufacturers Should Actually Publish</title>
+<meta name="description" content="An honest guide to llms.txt and llms-full.txt for B2B manufacturers: what the proposal says, which file to publish, how it fits with sitemap.xml and robots.txt, and what actually earns an AI citation.">
+<link rel="canonical" href="https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "llms.txt vs llms-full.txt: What B2B Manufacturers Should Actually Publish",
+      "description": "What llms.txt and llms-full.txt are, what the proposal says, which file a manufacturer should publish, and which signals actually drive AI citations.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-09",
+      "dateModified": "2026-12-09",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html"},
+      "keywords": "llms.txt, llms-full.txt, GEO for manufacturers, AI search, B2B AI citations, sitemap.xml, robots.txt, llms.txt example"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"llms.txt vs llms-full.txt","item":"https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Do ChatGPT, Perplexity or Gemini read llms.txt?","acceptedAnswer":{"@type":"Answer","text":"There is no public confirmation from the major AI providers that their consumer models systematically read llms.txt when answering questions. It is a community proposal, not a standard adopted by those engines. Treat it as low-cost, low-risk hygiene, not as a ranking factor."}},
+        {"@type":"Question","name":"What is the difference between llms.txt and llms-full.txt?","acceptedAnswer":{"@type":"Answer","text":"llms.txt is a short index: a project name, a brief summary and grouped links with descriptions. llms-full.txt is the extended variant that expands those links into the full text of the content in one file. The short file is a map; the full file is the whole book in a single document."}},
+        {"@type":"Question","name":"Should a B2B manufacturer publish both files?","acceptedAnswer":{"@type":"Answer","text":"Publish the short llms.txt first. Add llms-full.txt only if you can maintain it, because it duplicates page content and goes stale quickly. For a typical manufacturer, a clean short index plus well-structured HTML pages and a complete sitemap earns more than a large, neglected full-text file."}},
+        {"@type":"Question","name":"Does llms.txt replace sitemap.xml or robots.txt?","acceptedAnswer":{"@type":"Answer","text":"No. robots.txt controls crawler access, sitemap.xml lists discoverable URLs, and llms.txt is a human-and-machine-readable summary proposal. They solve different problems and should all be present and consistent."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / llms.txt vs llms-full.txt</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO · Field Guide</span>
+    <h1>llms.txt vs llms-full.txt</h1>
+    <p>Two text files, a lot of conflicting advice, and no public proof that the big AI models read either one. Here is what the proposal actually says, which file a manufacturer should publish, and the signals that do the real work.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>2017</b><span>founded</span></div>
+    <div class="stat"><b>500K+</b><span>units / month</span></div>
+    <div class="stat"><b>167+</b><span>stock models</span></div>
+    <div class="stat"><b>50+</b><span>export markets</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#honest">The honest answer first</a></li>
+      <li><a href="#twofiles">What the two files actually are</a></li>
+      <li><a href="#format">A clean llms.txt format</a></li>
+      <li><a href="#stack">Where it sits in the technical stack</a></li>
+      <li><a href="#signals">What earns the citation instead</a></li>
+      <li><a href="#rollout">A 30-day rollout</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Every few months a new file gets described as the way to "get into ChatGPT". llms.txt is the latest. This guide takes a manufacturer's view: what is cheap to do, what is likely to matter, and what is a distraction from the unglamorous work of having accurate, crawlable product facts on your own site.</p>
+
+  <h2 id="honest">1. The honest answer first</h2>
+  <p>llms.txt is a <strong>community proposal</strong>, published as a convention for describing a site to language models. It is not a standard adopted by the major AI providers, and there is no public confirmation that ChatGPT, Perplexity or Gemini systematically read it when answering a question. Some tools and crawlers experiment with it; the consumer models have not announced a dependency on it.</p>
+  <p>That does not make it useless. It is a small text file, costs almost nothing to maintain, and forces a team to write a one-paragraph description of what the company does. Publish it, link it, keep it accurate — then move on. Anyone selling it as a shortcut to AI visibility is overselling.</p>
+  <div class="callout"><b>Bottom line:</b> treat llms.txt as hygiene, not a ranking factor. If a choice has to be made between an hour spent on the file and an hour spent correcting product specs on a page that AI engines already crawl, spend the hour on the page.</div>
+
+  <figure class="fig">
+    <img src="../images/bottle-1.png" alt="Stainless steel bottle product page used as a citable source" style="width:100%">
+    <figcaption>Fig. 1 — A product page. The facts an AI engine quotes come from structured, crawlable page content, not from a summary file alone.</figcaption>
+  </figure>
+
+  <h2 id="twofiles">2. What the two files actually are</h2>
+  <p>llms.txt and llms-full.txt follow the same convention but serve different purposes. Confusing them is the most common implementation mistake.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>File</th><th>Content</th><th>Best use</th><th>Main risk</th></tr></thead>
+      <tbody>
+        <tr><td>llms.txt</td><td>Project name, short summary, grouped links with one-line descriptions</td><td>A map of the site and its most important pages</td><td>Stale links after a redesign</td></tr>
+        <tr><td>llms-full.txt</td><td>The expanded text of the linked content in one file</td><td>A single document for tools that want full context in one fetch</td><td>Duplicated content that drifts out of sync</td></tr>
+        <tr><td>sitemap.xml</td><td>Machine-readable URL list with change frequency and priority</td><td>Discovery for conventional search crawlers</td><td>Missing or orphaned URLs</td></tr>
+        <tr><td>robots.txt</td><td>Crawler access rules</td><td>Allowing or blocking bots at the gate</td><td>Accidentally blocking AI crawlers</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For a small or mid-sized manufacturer, the short file wins. A supplier with 167 models and a growing blog can keep an index accurate; keeping a full-text copy of every page accurate is another job, and a stale full-text file is worse than no file.</p>
+
+  <h2 id="format">3. A clean llms.txt format</h2>
+  <p>The convention is deliberately simple: a top-level heading, a quoted summary, then sections of markdown links with a short note after each. Put it at the root of the domain so it lives at <code>https://ssmug.com/llms.txt</code>, and keep the link text descriptive rather than generic.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Element</th><th>Example</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Heading</td><td># SSMug</td><td>States the entity name consistently with the rest of the site</td></tr>
+        <tr><td>Summary</td><td>&gt; A drinkware manufacturer in Yongkang, China</td><td>Gives a machine and a human the one-paragraph answer</td></tr>
+        <tr><td>Section</td><td>## Company facts (verified)</td><td>Groups facts so they can be lifted without surrounding prose</td></tr>
+        <tr><td>Link with note</td><td>- [Products](https://ssmug.com/products.html) — catalog by category</td><td>Adds context that a bare URL does not carry</td></tr>
+        <tr><td>Key terms</td><td>OEM, ODM, MOQ, AQL definitions</td><td>Fixes the meaning of terms buyers ask about</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Write the summary in plain language and keep names, locations and numbers identical to the About page and the Organization schema. Inconsistent identity across those surfaces is a bigger problem than a missing file.</p>
+
+  <figure class="fig">
+    <img src="../images/tumbler-2.png" alt="Insulated tumblers with slide lids used in structured product content" style="width:100%">
+    <figcaption>Fig. 2 — Tumblers with slide lids. A machine-readable record works best when the underlying page states the model, material, capacity and finish in plain text.</figcaption>
+  </figure>
+
+  <h2 id="stack">4. Where it sits in the technical stack</h2>
+  <p>Think of the four files as different jobs. robots.txt decides what may be fetched. sitemap.xml says what exists. llms.txt summarizes what matters. Structured data inside the pages states what each fact means. None replaces another.</p>
+  <ul>
+    <li><strong>robots.txt:</strong> allow the AI crawlers you want to read the site, and check that a future "disallow all" rule does not silently remove every citation.</li>
+    <li><strong>sitemap.xml:</strong> include the product pages, market pages and blog posts you want discovered; keep it free of 404s and canonical conflicts.</li>
+    <li><strong>llms.txt:</strong> link to the small set of pages that define the company and its core offer, not every URL.</li>
+    <li><strong>Schema on the page:</strong> Organization, Product/Offer and FAQPage give engines explicit fields to quote.</li>
+  </ul>
+  <p>Consistency is the test. If llms.txt says the company was founded in 2017 while the About page says something else, a machine has no reason to trust either. One fact, one version, repeated across surfaces.</p>
+
+  <h2 id="signals">5. What earns the citation instead</h2>
+  <p>When an AI engine answers "who makes private-label stainless steel tumblers in China", it needs a sentence it can quote and enough context to attribute it. These are the page-level habits that make that possible:</p>
+  <ul>
+    <li><strong>Direct answers near the top.</strong> A two-sentence answer before the long explanation gives a retrieval system a clean passage.</li>
+    <li><strong>Facts as tables.</strong> Capacity, MOQ ranges, lead times and certifications are easier to quote as labeled rows than as adjectives.</li>
+    <li><strong>Stable URLs.</strong> A page that keeps its address accumulates trust; a page that moves every quarter does not.</li>
+    <li><strong>Part numbers and specs.</strong> Specific models and materials are more citable than "high-quality drinkware".</li>
+    <li><strong>Third-party evidence.</strong> Test reports, trade-show presence and named buyers give a claim somewhere to land outside your own domain.</li>
+  </ul>
+  <p>Notice that all five live on or around the page itself. That is why the file debate should stay proportionate.</p>
+
+  <figure class="fig">
+    <img src="../images/plastic-1.png" alt="BPA-free plastic drinkware used as an example of specific product facts" style="width:100%">
+    <figcaption>Fig. 3 — Specific product facts — material, capacity, certification — give an AI engine something concrete to quote.</figcaption>
+  </figure>
+
+  <!-- HOOK 1: mid-article, high intent -->
+  <div class="hook">
+    <h3>Want a machine-readable product record for your own line?</h3>
+    <p>Send us a model and target market. We will show how we structure a drinkware fact set — model, material, capacity, finish, compliance and MOQ range — so you can apply the same format to your catalog.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Request%20a%20sample%20machine-readable%20product%20record&body=Hi%20SSMug%20team%2C%0A%0APlease%20share%20an%20example%20of%20a%20structured%20product%20fact%20set%20for%3A%0A-%20Product%20type%3A%0A-%20Target%20market%3A%0A-%20Model%20or%20SKU%20(if%20you%20have%20one)%3A%0A%0AI%20would%20like%20to%20see%20how%20you%20format%20specs%2C%20compliance%20and%20MOQ%20ranges.">✉️ Request a sample fact set</a></p>
+  </div>
+
+  <h2 id="rollout">6. A 30-day rollout for a manufacturer</h2>
+  <p>A realistic sequence keeps the file work in its place and puts most of the effort into pages:</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Week</th><th>Action</th><th>Output</th></tr></thead>
+      <tbody>
+        <tr><td>1</td><td>Audit facts: company name, founding year, capacity, certifications, flagship models</td><td>One canonical fact sheet</td></tr>
+        <tr><td>2</td><td>Publish llms.txt at the root and align it with the About page and Organization schema</td><td>Short index file</td></tr>
+        <tr><td>3</td><td>Rewrite five key pages with direct answers, fact tables and stable URLs</td><td>Citable page set</td></tr>
+        <tr><td>4</td><td>Check robots.txt, sitemap coverage and AI crawler access; run a prompt test set</td><td>Baseline for the next 90 days</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Only add llms-full.txt after week 4, and only if someone owns its updates. A full-text file that reflects last year's catalog is worse than a short index that points at current pages.</p>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>Do ChatGPT, Perplexity or Gemini read llms.txt?</strong><br>There is no public confirmation that the major AI providers systematically read it when answering questions. It is a community proposal, not an adopted standard. Publish it as low-cost hygiene, not as a ranking factor.</p>
+  <p><strong>What is the difference between llms.txt and llms-full.txt?</strong><br>llms.txt is a short index with a summary and grouped links. llms-full.txt expands those links into the full text in one file. The short file is a map; the full file is the whole document in one fetch.</p>
+  <p><strong>Should a B2B manufacturer publish both files?</strong><br>Publish the short llms.txt first. Add llms-full.txt only if you can maintain it, because it duplicates page content and goes stale. A clean index plus well-structured HTML pages earns more than a neglected full-text file.</p>
+  <p><strong>Does llms.txt replace sitemap.xml or robots.txt?</strong><br>No. robots.txt controls crawler access, sitemap.xml lists discoverable URLs, and llms.txt is a summary proposal. They solve different problems and should all be present and consistent.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Reviewing your supplier's site for AI search?</h3>
+    <p>Email us the URL and your market. We will tell you what we see from a manufacturer's side — what is structured, what is missing, and which questions a buyer like you is likely to ask an AI engine.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Review%20a%20drinkware%20site%20for%20AI%20search&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20an%20informal%20review%20of%3A%0A-%20Site%20URL%3A%0A-%20My%20market%3A%0A-%20The%20questions%20I%20expect%20buyers%20to%20ask%20an%20AI%20engine%3A%0A%0AWhat%20is%20structured%20well%20and%20what%20is%20missing%3F">✉️ Ask for an informal review</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
