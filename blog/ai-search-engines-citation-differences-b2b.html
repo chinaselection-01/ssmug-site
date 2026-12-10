@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>What ChatGPT, Perplexity, Gemini and Copilot Actually Cite: A B2B Manufacturer's Guide</title>
+<meta name="description" content="An honest comparison of how the four major AI search engines find and cite sources, and what a B2B manufacturer can publish once to be citable across all of them.">
+<link rel="canonical" href="https://ssmug.com/blog/ai-search-engines-citation-differences-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "What ChatGPT, Perplexity, Gemini and Copilot Actually Cite: A B2B Manufacturer's Guide",
+      "description": "A fact-based comparison of AI search citation behavior and a publish-once checklist for B2B manufacturers.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-10",
+      "dateModified": "2026-12-10",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/ai-search-engines-citation-differences-b2b.html"},
+      "keywords": "AI citations, ChatGPT sources, Perplexity citations, Gemini grounding, Copilot sources, GEO for manufacturers, B2B AI search"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/ai-search-engines-citation-differences-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"AI Search Citation Differences","item":"https://ssmug.com/blog/ai-search-engines-citation-differences-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/ai-search-engines-citation-differences-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Do ChatGPT, Perplexity, Gemini and Copilot use the same search index?","acceptedAnswer":{"@type":"Answer","text":"No. The products are publicly described as grounded in different retrieval systems: Gemini is grounded in Google Search, Copilot in Microsoft's Bing, Perplexity runs its own search-first answer engine with visible sources, and ChatGPT's web answers rely on Microsoft's Bing index. Exact indexes, blends and weightings are not published and change over time, so treat any detailed ranking claim with suspicion."}},
+        {"@type":"Question","name":"Is there a special format that gets a manufacturer cited by all four engines?","acceptedAnswer":{"@type":"Answer","text":"There is no guaranteed format. The practical common denominator is a page that states one question in the heading, answers it in the first paragraph, supports the answer with plain-text facts or a table, names the company and product consistently, is server-rendered and crawlable, and carries accurate structured data. This satisfies retrieval and attribution across engines without relying on a single vendor's signal."}},
+        {"@type":"Question","name":"Does structured data guarantee an AI citation?","acceptedAnswer":{"@type":"Answer","text":"No. Structured data helps machines interpret entities and relationships, but there is no public evidence that any schema type guarantees a citation in an AI answer. Think of it as a correctness layer: it reduces the chance that a machine misreads your company, product names or FAQ, and it supports validation and monitoring."}},
+        {"@type":"Question","name":"How should a small manufacturer measure AI citations without expensive tools?","acceptedAnswer":{"@type":"Answer","text":"Keep a fixed prompt set of 20 to 40 real buyer questions, run it monthly in each engine you care about, and log whether your brand or product appears, which page is cited and how accurately your facts are repeated. Add server-log checks that the major AI crawlers can fetch your key pages. Trend over time matters more than any single month's number."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / AI Search Citation Differences</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">GEO Field Guide · 2026</span>
+    <h1>What ChatGPT, Perplexity, Gemini and Copilot Actually Cite</h1>
+    <p> Four AI search engines, four different ways of finding and quoting a source. A fact-based look at the mechanical differences — and the publish-once checklist that works across all of them.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>4</b><span>major engines compared</span></div>
+    <div class="stat"><b>20–40</b><span>prompts in a tracker</span></div>
+    <div class="stat"><b>60–80 words</b><span>answer block length</span></div>
+    <div class="stat"><b>1</b><span>page set, four engines</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#honest">First, an honest boundary</a></li>
+      <li><a href="#engines">The four engines compared</a></li>
+      <li><a href="#common">The common denominator that survives all four</a></li>
+      <li><a href="#wiring">How to wire the page set</a></li>
+      <li><a href="#measure">A measurement loop a small factory can run</a></li>
+      <li><a href="#mistakes">Five claims to ignore</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Generative-engine optimisation attracts confident advice that the underlying systems do not support. Before comparing engines, it helps to separate what is publicly documented from what is guesswork. A manufacturer does not need to reverse-engineer four ranking algorithms. It needs a set of pages that each engine can fetch, parse and attribute correctly — and a way to check whether it happened.</p>
+
+  <h2 id="honest">1. First, an honest boundary</h2>
+  <p>The products in this comparison are built around different retrieval systems. Google has publicly described Gemini as grounded in Google Search. Microsoft describes Copilot as grounded in Bing. Perplexity presents itself as a search-first answer engine and shows its sources in the interface. OpenAI's web-connected answers have relied on Microsoft's Bing index. That is the reliable part of the picture.</p>
+  <p>What is not public is the detailed weighting: how each engine blends its index with model knowledge, how it chooses three sources over five, or how a specific signal changes that choice. Those mechanisms change without notice. Any article that gives you a precise formula or a guaranteed schema trick is claiming knowledge that is not publicly available. The right response is to build for the stable layer — crawlable pages, clear facts, consistent entities — and then measure what actually happens to your brand.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-1.png" alt="Stainless steel water bottle used to illustrate a machine-readable product record">
+    <figcaption>Fig. 1 — A product is easiest to cite when the same facts appear on a crawlable page, in a table, in structured data and in the discovery files. One source of truth, four surfaces.</figcaption>
+  </figure>
+
+  <h2 id="engines">2. The four engines compared</h2>
+  <p>The table below sticks to publicly described retrieval behaviour and its practical consequence. It is a working model for publishers, not a claim about internal ranking weight.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Engine</th><th>Publicly described grounding</th><th>How sources appear</th><th>Publisher takeaway</th></tr></thead>
+      <tbody>
+        <tr><td>Gemini</td><td>Grounded in Google Search</td><td>Sources shown alongside the answer</td><td>Standard search hygiene — indexation, freshness, clear page structure — travels directly into the grounded answer.</td></tr>
+        <tr><td>Copilot</td><td>Grounded in Microsoft's Bing</td><td>Inline citations in the answer</td><td>Bing crawlability and accurate page titles matter; Bing Webmaster Tools is worth monitoring.</td></tr>
+        <tr><td>Perplexity</td><td>Search-first answer engine with visible sources</td><td>Source links displayed for the user to inspect</td><td>Plain-text factual pages with named sources are easy to surface and easy for a reader to verify.</td></tr>
+        <tr><td>ChatGPT</td><td>Web answers grounded in Microsoft's Bing index</td><td>Citation links for retrieved claims</td><td>The same crawlable, well-structured page set used for Bing also supports web-grounded answers.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notice what the table does not say: that any one engine "prefers" a particular schema type, word count or publishing cadence as a matter of public fact. What it does show is a convergence on retrieval. All four need to find a page, read it, and map the claim to a source. The practical consequence is that a single well-built page set serves all four better than four bespoke versions built on rumour.</p>
+
+  <div class="callout"><b>Honest framing:</b> no public evidence shows that any AI engine reads llms.txt, or that FAQPage schema alone earns a citation. These files help with clarity, validation and machine parsing. Treat them as hygiene, not as a lever with a guaranteed return.</div>
+
+  <h2 id="common">3. The common denominator that survives all four</h2>
+  <p>A page that is easy to retrieve and attribute has a recognisable shape. It starts with one specific question in the heading — not a broad topic label. It answers that question in the first 60 to 80 words, in plain language, with a number or a defined term where a number or term exists. It then supports the answer with a table or a short list of facts, because tables compress many verifiable facts into a small, parseable block.</p>
+  <p>Next, it states boundaries: where the answer stops being true, which conditions change it, and what the reader should check for their own case. Boundary statements are useful to a retrieval system because they prevent a claim from being quoted outside its valid context — and useful to a buyer because they signal that the publisher understands the subject. Finally, the page names the company and product consistently, gives a clear next step, and carries a visible publication or update date.</p>
+  <p>This five-block pattern — question, short answer, fact table, boundaries, source and next step — is not a trick tied to one engine. It is simply the format in which a machine can find a claim, a human can verify it, and both can tell where it came from. A drinkware manufacturer can apply it to MOQ, lead time, material grades, food-contact documents, insulation testing, packaging and every other commercial question buyers ask.</p>
+
+  <figure class="fig">
+    <img src="../images/plastic-2.png" alt="Plastic drinkware product used to illustrate consistent product naming for AI retrieval">
+    <figcaption>Fig. 2 — Consistent product names matter. If a model number appears in three different forms across your site, a retrieval system cannot reliably attach the same facts to the same product.</figcaption>
+  </figure>
+
+  <h2 id="wiring">4. How to wire the page set</h2>
+  <p>Publishing the content is only half the work. The page also needs to be reachable and interpretable. The wiring below is deliberately boring, because boring infrastructure is what all four engines can use.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Layer</th><th>What to do</th><th>Why it matters here</th></tr></thead>
+      <tbody>
+        <tr><td>Rendering</td><td>Serve the core answer, facts and table in the initial HTML, not only after JavaScript runs.</td><td>A crawler that does not execute scripts still sees the citable content.</td></tr>
+        <tr><td>URLs and canonicals</td><td>One stable URL per question, one self-referencing canonical, no duplicate variants.</td><td>Attribution goes to a single address instead of being split across copies.</td></tr>
+        <tr><td>Sitemap and robots.txt</td><td>List the pages in sitemap.xml and allow the major AI crawlers where you want citations.</td><td>Discovery and permission are the first gates in every engine's chain.</td></tr>
+        <tr><td>Structured data</td><td>Accurate Organization, Product, BreadcrumbList and FAQPage JSON-LD, validated, with no invented fields.</td><td>Reduces the chance of a machine misreading company or product identity.</td></tr>
+        <tr><td>Internal links and llms.txt</td><td>Link each answer page from a hub; keep an llms.txt index of the most useful URLs.</td><td>Gives crawlers a short path to the pages you most want cited.</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>For a drinkware supplier, the hub-and-answer structure is natural. A "sourcing guide" hub links to individual answer pages on minimum order quantity, lid types, decoration methods, food-contact documents, wall thickness and lead time. Each answer page states the same company identity and uses the same model names. That consistency is what lets a retrieval system associate a fact with your brand rather than with a generic description of the industry.</p>
+
+  <h2 id="measure">5. A measurement loop a small factory can run</h2>
+  <p>You do not need an enterprise GEO platform to find out whether the work is landing. Build a fixed prompt set of 20 to 40 questions that your buyers actually ask — the wording from real enquiries is better than invented prompts. Run the same set monthly in each engine you care about, in a clean session, and record three things: whether your brand appears, which page is cited if any, and whether your numbers are repeated correctly.</p>
+  <p>Add a second, quieter signal from your own logs. Check whether the major AI crawlers are fetching your answer pages and how often. If a page is never fetched, no amount of on-page optimisation will get it cited. If it is fetched but never quoted, the answer block or the fact density is the next place to look. Trend these observations over three to six months; a single month is too noisy to act on, especially for a niche B2B category where total citation volume is low.</p>
+  <p>The accuracy check deserves as much attention as the presence check. Being cited with the wrong MOQ, an outdated lead time or a confused company name is worse than not being cited, because a buyer may act on the wrong fact. When you spot a mismatch, look for the page where that wrong fact could have been learned and correct it at the source.</p>
+
+  <h2 id="mistakes">6. Five claims to ignore</h2>
+  <p>First, "add this schema and ChatGPT will cite you". No public evidence supports a guarantee. Second, "AI engines ignore meta descriptions". There is no public, stable rule of that kind across four changing products. Third, "llms.txt is an official standard". It is a community proposal, not a standard adopted by the major model providers.</p>
+  <p>Fourth, "you must publish a different version for each engine". In a niche B2B category, the cost of maintaining four variants usually exceeds any benefit; a single clear page set is the better bet. Fifth, "citations equal orders". A citation can put you on a shortlist, but the buyer still needs a fast, credible answer to an enquiry. Keep the email path short and the facts on the page consistent with the quote your team sends.</p>
+
+  <!-- HOOK 1: mid-article, high intent -->
+  <div class="hook">
+    <h3>Want a citable product fact sheet for your drinkware range?</h3>
+    <p>Send us the models you buy and the markets you serve. We will reply with a sample fact-sheet structure — capacities, materials, MOQ ranges, lead times and compliance documents — built so a machine can quote it accurately.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Sample%20citable%20fact%20sheet%20for%20my%20drinkware%20range&body=Hi%20SSMug%20team%2C%0A%0APlease%20send%20a%20sample%20fact-sheet%20structure%20for%3A%0A-%20Product%20types%3A%0A-%20Target%20markets%3A%0A-%20Approximate%20annual%20volume%3A%0A%0AI%20would%20like%20to%20see%20how%20you%20structure%20MOQ%2C%20lead%20time%20and%20compliance%20facts.">✉️ Request the fact-sheet template</a></p>
+  </div>
+
+  <figure class="fig">
+    <img src="../images/tumbler-3.png" alt="Insulated tumblers illustrating consistent product naming and fact sheets">
+    <figcaption>Fig. 3 — Build one structured record per model and reuse it everywhere. The same names and numbers should appear on the product page, in the table, in schema and in your quotation.</figcaption>
+  </figure>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>Do ChatGPT, Perplexity, Gemini and Copilot use the same search index?</strong><br>No. The products are publicly described as grounded in different retrieval systems: Gemini is grounded in Google Search, Copilot in Microsoft's Bing, Perplexity runs its own search-first answer engine with visible sources, and ChatGPT's web answers rely on Microsoft's Bing index. Exact indexes, blends and weightings are not published and change over time, so treat any detailed ranking claim with suspicion.</p>
+  <p><strong>Is there a special format that gets a manufacturer cited by all four engines?</strong><br>There is no guaranteed format. The practical common denominator is a page that states one question in the heading, answers it in the first paragraph, supports the answer with plain-text facts or a table, names the company and product consistently, is server-rendered and crawlable, and carries accurate structured data. This satisfies retrieval and attribution across engines without relying on a single vendor's signal.</p>
+  <p><strong>Does structured data guarantee an AI citation?</strong><br>No. Structured data helps machines interpret entities and relationships, but there is no public evidence that any schema type guarantees a citation in an AI answer. Think of it as a correctness layer: it reduces the chance that a machine misreads your company, product names or FAQ, and it supports validation and monitoring.</p>
+  <p><strong>How should a small manufacturer measure AI citations without expensive tools?</strong><br>Keep a fixed prompt set of 20 to 40 real buyer questions, run it monthly in each engine you care about, and log whether your brand or product appears, which page is cited and how accurately your facts are repeated. Add server-log checks that the major AI crawlers can fetch your key pages. Trend over time matters more than any single month's number.</p>
+
+  <p>Yongkang STWADD Houseware Co., Ltd. (the manufacturer behind SSMug) is a factory-based drinkware supplier, not a trading company. We operate under SGS, TÜV, ISO 9001, FDA and LFGB certification, work from a catalog of 167+ stock models, quote FOB Ningbo or FOB Shanghai, and typically deliver samples in 5–7 days and production in 25–35 days. We publish this kind of sourced, factual material so buyers and machines can check our claims before they write to us.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Prefer talking to a person about sourcing?</h3>
+    <p>One email is enough. Tell us what you are buying and where you sell it, and our sourcing team will send the facts you need to compare suppliers — typically within one business day.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Question%20about%20sourcing%20drinkware%20from%20your%20factory&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20to%20ask%20a%20few%20questions%20about%20sourcing%20custom%20drinkware.%0A%0AProduct%20types%3A%0ATarget%20market%3A%0ATypical%20order%20size%3A%0A%0AThanks%2C%20I%20look%20forward%20to%20your%20reply.">✉️ Ask our sourcing team</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
