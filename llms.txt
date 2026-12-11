@@ -142,6 +142,8 @@
 - https://ssmug.com/blog/faq-pages-ai-citations-after-rich-results.html — honest GEO guide for manufacturers: what Google's FAQ rich-result change did, what FAQPage schema still does, what AI engines actually quote, and the five-part answer block that earns attribution
 - https://ssmug.com/blog/reading-drinkware-test-reports-buyer-guide.html — buyer's guide to reading drinkware compliance documents: certificate vs report vs declaration, the five fields that make a report credible, part-by-part food-contact evidence, seven red flags and a paste-in PO clause
 - https://ssmug.com/blog/llms-txt-vs-llms-full-txt-b2b.html — honest GEO guide for manufacturers: llms.txt vs llms-full.txt, what the proposal does and does not do, how it fits with sitemap.xml and robots.txt, and the page-level signals that actually earn AI citations
+- https://ssmug.com/blog/tumbler-base-diameter-cup-holder-fit-guide.html — buyer's guide to tumbler base diameter and cup-holder fit: the four dimensions that decide fit (base diameter, taper, full-body diameter, protrusion envelope), typical holder sizes, a ten-minute sample test, design trade-offs and a paste-in PO spec block
+- https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html — GEO playbook for B2B manufacturers: why AI cites company facts wrong, how to build one canonical fact sheet, align visible text, FAQ, schema and llms.txt, write facts so they cannot be misread, and run a monthly AI citation correction loop
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
