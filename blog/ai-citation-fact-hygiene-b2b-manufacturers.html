@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>When AI Cites Your Factory Wrong: A Fact-Hygiene Playbook for B2B Manufacturers</title>
+<meta name="description" content="A practical playbook for B2B manufacturers whose facts get misquoted by AI search: build a single source of truth, align llms.txt, FAQ and schema, and run a correction loop.">
+<link rel="canonical" href="https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "When AI Cites Your Factory Wrong: A Fact-Hygiene Playbook for B2B Manufacturers",
+      "description": "How to reduce AI misquotation of your company facts with one canonical fact sheet, consistent phrasing, aligned schema and llms.txt, and a monthly correction loop.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-11",
+      "dateModified": "2026-12-11",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html"},
+      "keywords": "AI citation accuracy, fact hygiene, AI hallucination B2B, GEO for manufacturers, llms.txt, schema consistency, brand entity facts"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"Fact-Hygiene Playbook","item":"https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/ai-citation-fact-hygiene-b2b-manufacturers.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Why does AI search sometimes state the wrong facts about a company?","acceptedAnswer":{"@type":"Answer","text":"AI answers are assembled from retrieved passages and model knowledge, then written as fresh sentences. Errors happen when a company's facts conflict across pages, are stated vaguely, are missing altogether, or come from a third party that got them wrong. A model may also blend facts from two similar companies. A citation link proves a source was used, not that every sentence in the answer is faithful to it."}},
+        {"@type":"Question","name":"Does structured data stop an AI from getting my company facts wrong?","acceptedAnswer":{"@type":"Answer","text":"It reduces risk but cannot guarantee accuracy. There is no public evidence that any schema type forces an AI answer to be correct. What schema does is remove ambiguity: it tells a machine which name is the legal entity, which number is the model, and which statement is an answer. Accuracy improves when schema, visible page text, FAQ and llms.txt all say the same thing."}},
+        {"@type":"Question","name":"What is a single source of truth for company facts?","acceptedAnswer":{"@type":"Answer","text":"It is one authoritative page — often an About or Company Facts page — that holds the canonical version of each fact: legal name, founding year, location, capacity, certifications, product lines and contact. Every other surface, including FAQ, product pages, structured data and llms.txt, copies from it. When a fact changes, you update it once and then propagate the change."}},
+        {"@type":"Question","name":"How can a small manufacturer check whether AI is quoting its facts correctly?","acceptedAnswer":{"@type":"Answer","text":"Keep a fixed set of 20 to 40 questions a buyer actually asks, run them monthly in the engines you care about, and record three things: whether your company appears, which page is cited, and whether the facts repeated in the answer match your canonical sheet. Log errors by fact, fix the underlying source, and re-run the same prompt the following month to see whether the correction propagated."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / Fact-Hygiene Playbook</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">GEO Playbook · 2026</span>
+    <h1>When AI Cites Your Factory Wrong</h1>
+    <p>Your founding year is wrong. Your MOQ is doubled. A certification you hold is missing. This playbook is about the unglamorous work that fixes those errors: one canonical fact sheet, consistent phrasing everywhere, and a monthly correction loop.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>20–40</b><span>prompts in a fixed tracker</span></div>
+    <div class="stat"><b>1</b><span>canonical fact sheet</span></div>
+    <div class="stat"><b>4</b><span>surfaces that must agree</span></div>
+    <div class="stat"><b>Monthly</b><span>correction cadence</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this playbook</h4>
+    <ol>
+      <li><a href="#boundary">First, an honest boundary</a></li>
+      <li><a href="#why">Why AI gets company facts wrong</a></li>
+      <li><a href="#canonical">Build one canonical fact sheet</a></li>
+      <li><a href="#surfaces">Align the four surfaces</a></li>
+      <li><a href="#phrasing">Write facts so they cannot be misread</a></li>
+      <li><a href="#loop">Run a monthly correction loop</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Most generative-engine optimisation advice focuses on getting cited. Less is said about what happens when the citation is wrong — when an answer confidently states that your company was founded in a different year, holds a certificate it does not, or quotes an MOQ you would never accept. For a B2B manufacturer, that is not a vanity problem. A wrong fact in an AI answer can disqualify you from a buyer's shortlist before you ever see an inquiry.</p>
+
+  <h2 id="boundary">1. First, an honest boundary</h2>
+  <p>Nothing in this playbook guarantees that an AI answer will be accurate. AI systems assemble answers from retrieved passages and model knowledge, then generate fresh sentences. A visible citation link proves that a source was consulted; it does not prove that every claim in the answer faithfully represents that source. No published evidence shows that a particular schema type, word count or file format forces correctness.</p>
+  <p>What a manufacturer can control is the quality and consistency of the facts it publishes. When the same fact appears in one clear form on multiple crawlable surfaces, a machine has less room to guess. When facts conflict, are vague, or exist only in a PDF, the model fills the gap — sometimes from an outdated third-party page, sometimes from a similar company. Fact hygiene does not eliminate errors, but it measurably reduces the conditions that create them, and it gives you a process to fix them when they appear.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-3.png" alt="A stainless steel drinkware product used to illustrate a single consistent product record">
+    <figcaption>Fig. 1 — One product, one set of facts. When the name, model number and specification are identical on the product page, in the FAQ, in structured data and in llms.txt, a machine has a single clean record to quote.</figcaption>
+  </figure>
+
+  <h2 id="why">2. Why AI gets company facts wrong</h2>
+  <p>Errors are rarely random. They cluster around a handful of repeatable causes, and each has a practical remedy.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Cause</th><th>Typical symptom</th><th>Remedy</th></tr></thead>
+      <tbody>
+        <tr><td>Facts conflict across pages</td><td>Two different MOQs or founding years appear in one answer</td><td>One canonical fact sheet; every other page copies it</td></tr>
+        <tr><td>Information exists only in a PDF or image</td><td>The model cannot read the number and omits or invents it</td><td>Mirror key facts as crawlable HTML text</td></tr>
+        <tr><td>Vague or relative wording</td><td>"Large capacity" becomes an invented figure</td><td>Use numbers with units and conditions</td></tr>
+        <tr><td>Entity confusion with a similar company</td><td>Another factory's certification is attached to your name</td><td>Consistent legal name, address and sameAs links</td></tr>
+        <tr><td>Stale third-party directory data</td><td>An old figure outranks your current page</td><td>Publish current facts clearly and widely; correct directories where possible</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The first cause is by far the most common in manufacturer sites. A homepage says one thing, an About page says another, a product page implies a third, and a blog post written two years ago states a fourth. A retrieval system that pulls two of those passages into one answer produces a contradiction that looks like a hallucination but is really a self-inflicted inconsistency.</p>
+
+  <div class="callout"><b>Honest framing:</b> a citation is not a guarantee of accuracy. Treat every AI answer about your company as a claim to verify, not a fact to trust — including the flattering ones.</div>
+
+  <h2 id="canonical">3. Build one canonical fact sheet</h2>
+  <p>Pick one page as authoritative. For most manufacturers that is an About or Company Facts page. It should state, in plain crawlable text, the facts that buyers ask about and that AI answers tend to get wrong. Keep the list short and stable; every extra claim is another thing to maintain.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Fact family</th><th>Canonical statement</th><th>Why it matters</th></tr></thead>
+      <tbody>
+        <tr><td>Legal identity</td><td>Full legal entity name, trading brand, founding year, factory location</td><td>Prevents entity confusion with similarly named suppliers</td></tr>
+        <tr><td>Business model</td><td>Manufacturer versus trading company, what is done in house</td><td>A core buyer qualification question</td></tr>
+        <tr><td>Capacity and range</td><td>Units per month, number of stock models, product categories</td><td>High-value numbers that are easily misquoted</td></tr>
+        <tr><td>Certifications</td><td>Exact scheme names, what each covers, file availability</td><td>Overclaiming here creates compliance risk</td></tr>
+        <tr><td>Commercial terms</td><td>MOQ policy, sampling time, lead time, ports, contact</td><td>The facts most likely to be asked in an AI answer</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Once the sheet exists, treat it as the master. When a fact changes, update that page first, then propagate the change to every other surface in the same working session. A fact sheet that is not maintained becomes a new source of stale data within a year.</p>
+
+  <figure class="fig">
+    <img src="../images/plastic-1.png" alt="A BPA-free plastic bottle illustrating a product with consistent published facts">
+    <figcaption>Fig. 2 — Material and compliance claims are a common error point. State them on the product page, in the FAQ, in structured data and in llms.txt with the same wording.</figcaption>
+  </figure>
+
+  <h2 id="surfaces">4. Align the four surfaces</h2>
+  <p>A manufacturer typically publishes the same facts in four places. Accuracy depends on those four agreeing, because a retrieval system may encounter any one of them first.</p>
+  <ul>
+    <li><strong>Visible page text.</strong> The canonical statement on the About page, repeated naturally on product and blog pages.</li>
+    <li><strong>FAQ answers.</strong> Short, self-contained answers written as full sentences that can be quoted without the surrounding page.</li>
+    <li><strong>Structured data.</strong> Organization, Product and FAQPage markup that names the same entities and values as the visible text.</li>
+    <li><strong>Discovery files.</strong> llms.txt and sitemap.xml pointing to the authoritative pages, with descriptions that repeat the same core facts.</li>
+  </ul>
+  <p>The discipline is simple: schema must not say something the page does not say, and llms.txt must not describe a fact differently from the page it links to. A common failure is a schema field left over from a previous site version — for example, an old telephone number or a founding year that no longer matches the visible text. When machines see two versions, they may choose either. Validate structured data after each site change, not only once at launch.</p>
+
+  <h2 id="phrasing">5. Write facts so they cannot be misread</h2>
+  <p>The wording of a fact affects whether it survives quotation. A sentence that a machine can lift whole and still be true is worth more than a clever one.</p>
+  <ul>
+    <li><strong>Answer first.</strong> Put the number or definition in the first sentence, then add context.</li>
+    <li><strong>Use units and conditions.</strong> "Sampling takes 5 to 7 days" is safer than "sampling is fast."</li>
+    <li><strong>State ranges honestly.</strong> If MOQ depends on the model, say so; a range with a condition is more accurate and more useful than a single invented figure.</li>
+    <li><strong>Name the entity.</strong> Use the full company name at least once on each authoritative page rather than only "we" or "our factory."</li>
+    <li><strong>Avoid relative claims without proof.</strong> "Certified" should name the scheme; "leading" should not appear at all.</li>
+    <li><strong>Show a date.</strong> A visible publication or update date helps both humans and machines judge whether a fact is current.</li>
+  </ul>
+  <p>Consider how a sentence will read when it is extracted alone. "We can usually do that in about a week" becomes meaningless outside its page. "Sampling takes 5 to 7 days for stock models" remains true when quoted. The second form is what you want an AI engine to repeat.</p>
+
+  <!-- HOOK 1: mid-article, audit intent -->
+  <div class="hook">
+    <h3>Wondering what AI currently says about your company?</h3>
+    <p>Send us your brand or product name and the questions buyers ask most. We will show you how a manufacturer-side team structures the fact sheet, FAQ and structured data so those answers come out right.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=AI%20citation%20fact%20audit%20question&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20to%20know%20how%20you%20structure%20company%20facts%20for%20AI%20search.%0A%0A-%20My%20company%2Fbrand%3A%0A-%20Top%20three%20buyer%20questions%3A%0A-%20Main%20market%3A%0A%0APlease%20share%20your%20approach%20to%20fact%20sheets%2C%20FAQ%20and%20schema.">✉️ Ask us about fact structuring</a></p>
+  </div>
+
+  <p>Yongkang STWADD Houseware Co., Ltd. (brand: SSMug) has operated since 2017 as a factory-backed drinkware manufacturer in Yongkang, Zhejiang, with more than 500,000 units of monthly capacity and 167+ existing models. The company works under SGS, TÜV, ISO 9001, FDA and LFGB compliance files, samples in 5 to 7 days, and produces in 25 to 35 days after deposit, shipping FOB Ningbo or FOB Shanghai. Those statements are kept identical across the About page, FAQ, structured data and llms.txt — the practice this playbook describes.</p>
+
+  <h2 id="loop">6. Run a monthly correction loop</h2>
+  <p>Fact hygiene is a process, not a one-off cleanup. A small, repeatable loop is enough for most manufacturers.</p>
+  <ul>
+    <li><strong>Fix the prompt set.</strong> Write 20 to 40 questions a buyer would actually ask, from "what is your MOQ" to "which certifications does the factory hold." Keep the wording stable so results are comparable.</li>
+    <li><strong>Run them monthly.</strong> Use the engines your buyers use. Record whether your company appears, which page is cited, and whether the facts are correct.</li>
+    <li><strong>Log errors by fact.</strong> Note the exact wrong statement and the source page cited, if shown. Patterns reveal which surface needs work.</li>
+    <li><strong>Correct the source, not the symptom.</strong> If an MOQ is wrong, fix the canonical sheet and propagate it; do not just rewrite the blog post that happened to be quoted.</li>
+    <li><strong>Re-run the same prompt.</strong> Check next month whether the correction propagated. It may take more than one crawl cycle.</li>
+    <li><strong>Check crawler access.</strong> Confirm the major AI crawlers can fetch your authoritative pages, so corrections are actually discoverable.</li>
+  </ul>
+  <p>Trend matters more than a single month's score. A factory that sees two wrong facts in January and none in March has a working loop. One that gets a perfect answer today but never checks again will drift back into inconsistency within a quarter — usually right after a website update nobody told the content owner about.</p>
+
+  <figure class="fig">
+    <img src="../images/lunch-2.png" alt="An insulated lunch box representing a multi-part product with several published facts">
+    <figcaption>Fig. 3 — Multi-part products carry more facts and therefore more chances for an AI answer to go wrong. The same correction loop applies to every component claim.</figcaption>
+  </figure>
+
+  <p>A final note on scope: this is about accuracy, not about hiding information. Publishing a real range with a clear condition is better than publishing nothing, because silence invites a machine to borrow a fact from someone else. Manufacturers that state their facts plainly — including the limits — tend to be quoted more accurately than those that write promotional copy with no checkable numbers.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Build a fact sheet your buyers — and AI — can trust</h3>
+    <p>If you are a manufacturer sorting out your own GEO, our team is happy to compare notes on canonical fact pages, FAQ wording and structured data. One email is usually enough to start a useful conversation.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Exchanging%20notes%20on%20manufacturer%20GEO&body=Hi%20SSMug%20team%2C%0A%0AI%20work%20with%20a%20manufacturer%20and%20would%20like%20to%20compare%20notes%20on%20GEO%20and%20AI%20citation%20accuracy.%0A%0AMy%20sector%3A%0AMy%20main%20challenge%3A%0A%0ALet%27s%20talk.">✉️ Get in touch</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>Why does AI search sometimes state the wrong facts about a company?</strong><br>AI answers are assembled from retrieved passages and model knowledge, then written as fresh sentences. Errors happen when facts conflict across pages, are vague, are missing, or come from a third party that got them wrong. A model may also blend facts from two similar companies. A citation link proves a source was used, not that every sentence is faithful to it.</p>
+  <p><strong>Does structured data stop an AI from getting my facts wrong?</strong><br>It reduces risk but cannot guarantee accuracy. What schema does is remove ambiguity about which name is the legal entity, which number is the model, and which statement is an answer. Accuracy improves when schema, visible text, FAQ and llms.txt all say the same thing.</p>
+  <p><strong>What is a single source of truth for company facts?</strong><br>One authoritative page — often an About or Company Facts page — holding the canonical version of each fact: legal name, founding year, location, capacity, certifications, product lines and contact. Every other surface copies from it, and a change is made once then propagated.</p>
+  <p><strong>How can a small manufacturer check whether AI is quoting its facts correctly?</strong><br>Keep a fixed set of 20 to 40 real buyer questions, run them monthly in the engines you care about, and record whether your company appears, which page is cited, and whether the repeated facts match your canonical sheet. Log errors by fact, fix the source, and re-run the same prompt next month.</p>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
