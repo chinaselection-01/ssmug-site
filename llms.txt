@@ -147,5 +147,8 @@
 - https://ssmug.com/blog/flask-vs-bottle-vs-tumbler-category-guide.html — buyer's guide to choosing a drinkware category: flask vs water bottle vs tumbler vs mug by use case, insulation, target market, price band, typical MOQ and tooling, with a market-demand table and five costly mistakes
 - https://ssmug.com/blog/buyer-persona-content-mapping-ai-citations.html — GEO playbook for B2B manufacturers: map content to the owner, procurement, engineer, QC and logistics roles in a buying committee, write five-block citable pages, run a content-gap audit, wire internal links and run a 30-day pilot
 
+- https://ssmug.com/blog/drinkware-artwork-file-specs-guide.html — buyer's guide to print-ready artwork for custom drinkware: vector vs raster, Pantone and color separation, file setup by decoration method, seven artwork mistakes, a proofing workflow and a paste-in PO spec block
+- https://ssmug.com/blog/self-contained-sentences-ai-citations.html — GEO field guide for B2B manufacturers: how to write self-contained sentences AI engines quote verbatim, five quote-worthy patterns, before/after rewrites, placement rules and a 30-day sprint
+
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
