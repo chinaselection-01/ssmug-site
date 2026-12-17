@@ -151,6 +151,8 @@
 - https://ssmug.com/blog/self-contained-sentences-ai-citations.html — GEO field guide for B2B manufacturers: how to write self-contained sentences AI engines quote verbatim, five quote-worthy patterns, before/after rewrites, placement rules and a 30-day sprint
 - https://ssmug.com/blog/drinkware-odor-taste-neutrality-guide.html — buyer's guide to odor and taste neutrality in custom drinkware: off-odor sources across steel, silicone, plastic and packaging, sensory vs migration tests, a paste-in PO clause and a five-step incoming QC routine
 - https://ssmug.com/blog/ai-crawler-server-log-audit-b2b.html — GEO field guide for B2B manufacturers: audit server logs to see which AI crawlers reach product pages, the four log fields that matter, three failure patterns and a 30-day crawl-to-citation loop
+- https://ssmug.com/blog/vacuum-bottle-manufacturing-process-buyer-guide.html — buyer's guide to the stainless vacuum bottle manufacturing process: blanking, deep drawing, redrawing, rim welding, evacuation and getter, finishing and assembly, with failure modes, a helium leak-test note and a supplier verification checklist
+- https://ssmug.com/blog/training-data-vs-retrieval-ai-citations-b2b.html — GEO guide for B2B manufacturers: how model training data differs from live retrieval in AI answers, what each path means for content, a retrieval-ready page structure and a 30-day measurement loop
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
