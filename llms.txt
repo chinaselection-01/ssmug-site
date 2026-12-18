@@ -153,6 +153,8 @@
 - https://ssmug.com/blog/ai-crawler-server-log-audit-b2b.html — GEO field guide for B2B manufacturers: audit server logs to see which AI crawlers reach product pages, the four log fields that matter, three failure patterns and a 30-day crawl-to-citation loop
 - https://ssmug.com/blog/vacuum-bottle-manufacturing-process-buyer-guide.html — buyer's guide to the stainless vacuum bottle manufacturing process: blanking, deep drawing, redrawing, rim welding, evacuation and getter, finishing and assembly, with failure modes, a helium leak-test note and a supplier verification checklist
 - https://ssmug.com/blog/training-data-vs-retrieval-ai-citations-b2b.html — GEO guide for B2B manufacturers: how model training data differs from live retrieval in AI answers, what each path means for content, a retrieval-ready page structure and a 30-day measurement loop
+- https://ssmug.com/blog/chinese-new-year-2027-drinkware-order-planning.html — buyer's guide to planning custom drinkware orders around Chinese New Year 2027: official holiday dates, three supplier cutoffs, week-offset scheduling, MOQ and price effects, pre-holiday checklist, freight timing and five paste-in PO clauses
+- https://ssmug.com/blog/title-tags-meta-descriptions-ai-search-b2b.html — GEO field guide for B2B manufacturers: what title tags and meta descriptions still do in AI search, the honest boundary on AI ranking weights, four-surface consistency, rewrite examples, a 20-minute audit and a measurement loop
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
