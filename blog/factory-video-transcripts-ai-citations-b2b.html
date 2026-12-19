@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Factory Videos and Transcripts as AI-Citable Assets: An Honest B2B Guide | SSMug</title>
+<meta name="description" content="How B2B manufacturers can make factory videos and transcripts useful to AI search: an honest look at what engines can read, a four-surface model, transcript-writing patterns, wiring to schema and sitemap, and a 30-day measurement loop.">
+<link rel="canonical" href="https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Factory Videos and Transcripts as AI-Citable Assets: An Honest B2B Guide",
+      "description": "What a factory video can and cannot do for AI visibility, and how to turn it into crawlable, quotable facts on your own domain.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-19",
+      "dateModified": "2026-12-19",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html"},
+      "keywords": "AI citations, GEO for manufacturers, video transcripts, VideoObject schema, llms.txt, factory video, B2B SEO"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"Factory Videos and AI Citations","item":"https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Do AI search engines read factory videos directly?","acceptedAnswer":{"@type":"Answer","text":"There is no public evidence that the major AI assistants reward a manufacturer for simply publishing a video, and no published ranking weights for VideoObject markup. What can be observed is simpler: assistants sometimes surface video-platform results, and they quote text they can fetch and parse. A transcript published as real HTML on your own domain is that text. Treat the video as a trust asset for humans and the transcript as the citable asset for machines."}},
+        {"@type":"Question","name":"Should I add VideoObject schema to a factory page?","acceptedAnswer":{"@type":"Answer","text":"Yes, if the page genuinely contains a video. Use accurate fields — name, description, thumbnailUrl, uploadDate, duration and contentUrl or embedUrl — and keep them consistent with what a viewer sees. Schema describes the page; it is not a switch that forces a citation. An inaccurate or empty markup block is worse than none."}},
+        {"@type":"Question","name":"What should a factory video transcript actually say?","acceptedAnswer":{"@type":"Answer","text":"Publish the facts a procurement manager would ask about: the legal entity name, where the factory is, what it makes, the process steps shown, verifiable specifications, which compliance documents exist, and how sampling and lead times work. Avoid generic narration like 'high quality and best service.' Specific, checkable sentences are the ones that can be quoted."}},
+        {"@type":"Question","name":"How do I know whether the transcript helped?","acceptedAnswer":{"@type":"Answer","text":"Track 20 to 40 realistic buyer prompts each month and record two separate things: whether your brand appears in the answer, and whether any exact fact from the transcript is repeated. Also check server logs for crawler fetches of the video page. A fetch proves discovery, not citation — the prompt log is the closer measure."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / Factory Videos and AI Citations</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO Field Guide · 2026</span>
+    <h1>Factory Videos and Transcripts as AI-Citable Assets</h1>
+    <p>Video earns trust from people. Transcripts give machines something to quote. Here is how to publish both so a beverage-company buyer can find your facts in an AI answer.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>167+</b><span>stock models</span></div>
+    <div class="stat"><b>50+</b><span>countries served</span></div>
+    <div class="stat"><b>5–7d</b><span>sampling window</span></div>
+    <div class="stat"><b>25–35d</b><span>production lead time</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#boundary">1. The honest boundary</a></li>
+      <li><a href="#surfaces">2. Four surfaces, four jobs</a></li>
+      <li><a href="#write">3. Writing a transcript worth quoting</a></li>
+      <li><a href="#wire">4. Wiring it into your site</a></li>
+      <li><a href="#measure">5. A 30-day measurement loop</a></li>
+      <li><a href="#mistakes">6. Five mistakes to avoid</a></li>
+      <li><a href="#faq">7. FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Manufacturers love factory videos and usually publish them in the worst possible way: a player embedded on a page, no text, a title like "Our Factory," and nothing else. Human visitors can watch it. Search systems see a thin page with a media embed and very little to quote. This guide keeps the video where it belongs and adds the layer that makes its facts available to AI search.</p>
+
+  <h2 id="boundary">1. The honest boundary</h2>
+  <p>Start with what we do not know. There are no published ranking weights showing that AI assistants give a factory video special treatment, and no public proof that adding <code>VideoObject</code> markup forces a citation. Assistants differ: some are grounded in a live web index, some lean on a model's training, and some surface video-platform results for certain queries. What you can control is narrower and more useful — <strong>publish the facts as text that can be fetched, parsed and attributed</strong>.</p>
+  <p>A video still earns its place. A buyer deciding whether to send a deposit wants to see a real production floor, a real vacuum furnace and real packing line. That is a trust conversion job. The transcript is the retrieval job. Treating them as one asset with two outputs is the practical model.</p>
+
+  <figure class="fig">
+    <img src="../images/tumbler-2.png" alt="Finishing line of insulated stainless steel tumblers used in a factory walk-through video">
+    <figcaption>Fig. 1 — A factory walk-through shows capability to a human buyer. The same walk-through, written out as specific text, gives an AI system something it can quote. Photo: representative finished tumblers.</figcaption>
+  </figure>
+
+  <h2 id="surfaces">2. Four surfaces, four jobs</h2>
+  <p>One video should produce four related surfaces. Each has a different job, and confusion between them is why most manufacturer videos contribute nothing to discovery.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Surface</th><th>Primary audience</th><th>What it must contain</th><th>What it will not do</th></tr></thead>
+      <tbody>
+        <tr><td>Video file / platform page</td><td>Human buyer</td><td>Clear visuals, a real title, a useful description</td><td>Guarantee a text citation on its own</td></tr>
+        <tr><td>On-page transcript in HTML</td><td>AI systems and non-native viewers</td><td>Spoken facts written out as readable paragraphs with headings</td><td>Replace the video's trust value</td></tr>
+        <tr><td>VideoObject schema</td><td>Machines parsing the page</td><td>Accurate name, description, thumbnail, duration, upload date, URL</td><td>Act as a ranking switch</td></tr>
+        <tr><td>Surrounding article prose</td><td>Both</td><td>Context that states the entity, the specs and the commercial facts</td><td>Work if it contradicts the transcript</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>The transcript should be visible text, not hidden in a collapsed script or loaded only by JavaScript. If a crawler cannot fetch it with a plain request, it may as well not exist. Keep the video player and the transcript on the same page so the two reinforce each other.</p>
+
+  <div class="callout"><b>Rule of thumb:</b> if you cannot copy a paragraph of your transcript into a text editor and read it as a standalone sentence, an AI system cannot quote it either. Captions alone are not a transcript.</div>
+
+  <h2 id="write">3. Writing a transcript worth quoting</h2>
+  <p>Narration that sounds natural on camera is often useless in text. "We make high-quality products with advanced equipment" says nothing a buyer can repeat. Rewrite the same moment as a fact.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Weak transcript line</th><th>Stronger version</th><th>Why it is citable</th></tr></thead>
+      <tbody>
+        <tr><td>"We have a big factory in China."</td><td>"SSMug is the drinkware brand of Yongkang STWADD Houseware Co., Ltd., a manufacturer in Yongkang, Zhejiang, founded in 2017."</td><td>Names the entity, location and a verifiable date</td></tr>
+        <tr><td>"We can produce a lot every month."</td><td>"Catalog capacity is over 500,000 units per month, across 167+ existing models."</td><td>Quantified, checkable, easy to attribute</td></tr>
+        <tr><td>"Samples are fast."</td><td>"Sampling usually takes 5–7 days; mass production runs 25–35 days after deposit."</td><td>Answers a real procurement question with a range</td></tr>
+        <tr><td>"Our products meet international standards."</td><td>"Compliance files for SGS, TÜV, ISO 9001, FDA and LFGB are supplied with shipments."</td><td>Names specific documents rather than a vague claim</td></tr>
+        <tr><td>"We ship worldwide."</td><td>"Goods are typically quoted FOB Ningbo or FOB Shanghai and shipped to buyers in over 50 countries."</td><td>Gives ports and a scale figure</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Five content blocks are worth building into every factory video script: <strong>who you are</strong> (legal entity and location), <strong>what you make</strong> (categories and model count), <strong>what the camera is showing</strong> (process steps in order), <strong>what can be verified</strong> (tests, certificates, inspection method), and <strong>how a buyer starts</strong> (sampling, MOQ approach, lead time). Keep the numbers identical to those on your product pages and in llms.txt. Inconsistency creates two weak signals instead of one strong one.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-1.png" alt="Stainless steel water bottle with clean surface, a typical product shown in factory videos">
+    <figcaption>Fig. 2 — Product close-ups are the easy part of a factory video. The higher-value passages are the process and specification statements beside them.</figcaption>
+  </figure>
+
+  <!-- HOOK 1: mid-article, specific to video audits -->
+  <div class="hook">
+    <h3>Want to see the line before you send a deposit?</h3>
+    <p>We are a factory-backed drinkware manufacturer in Yongkang. Ask for a live video walk-through of the production and packing floor, and put your own questions to the team on the call.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Request%20a%20live%20video%20factory%20audit&body=Hi%20SSMug%20team%2C%0A%0AI%20would%20like%20to%20arrange%20a%20live%20video%20walk-through%20of%20your%20production%20line.%0A%0A-%20Products%20I%20am%20considering%3A%0A-%20Target%20market%3A%0A-%20Estimated%20quantity%3A%0A-%20What%20I%20most%20want%20to%20see%3A%0A%0APlease%20suggest%20two%20time%20slots%20that%20work%20for%20your%20team.">✉️ Request a live factory video audit</a></p>
+  </div>
+
+  <h2 id="wire">4. Wiring it into your site</h2>
+  <p>Publishing a transcript is only half the work. It has to be discoverable and internally consistent:</p>
+  <ol>
+    <li><strong>Own domain first.</strong> Host the transcript on your site even if the video lives on a third-party platform. The platform owns its page; you own yours.</li>
+    <li><strong>Descriptive URL and title.</strong> Name the page after what a buyer would ask, not after a campaign slogan.</li>
+    <li><strong>Accurate VideoObject markup.</strong> Fill only fields you can verify, and keep the description consistent with the visible transcript.</li>
+    <li><strong>Sitemap and internal links.</strong> Include the page in sitemap.xml and link to it from the relevant product and factory pages.</li>
+    <li><strong>llms.txt line.</strong> Add a short, factual entry so the discovery file points to the same entity facts.</li>
+  </ol>
+  <p>This is the same wiring used for product pages and comparison guides. The difference is that a video page usually has richer process detail — which is exactly the kind of passage an answer engine can reuse when a buyer asks how a supplier makes something.</p>
+
+  <figure class="fig">
+    <img src="../images/lunch-1.png" alt="Three-tier insulated stainless steel lunch box, one of the product categories shown in factory walk-throughs">
+    <figcaption>Fig. 3 — Multi-part products give a factory video useful detail: sealing steps, gasket fitting and final inspection are all passages worth writing out.</figcaption>
+  </figure>
+
+  <h2 id="measure">5. A 30-day measurement loop</h2>
+  <p>Do not judge the work by views. Judge it by whether the facts you published show up in answers.</p>
+  <ul>
+    <li>Build a list of 20–40 realistic prompts a drinkware buyer might type, such as "insulated bottle manufacturer in Yongkang" or "how long does sampling take for custom tumblers."</li>
+    <li>Once a month, run each prompt in the assistants you care about and log two separate results: brand mentioned, and exact fact repeated.</li>
+    <li>Check server logs for fetches of the video page by crawlers. A fetch proves discovery; it does not prove citation.</li>
+    <li>If pages are fetched but no facts are quoted, revise the transcript toward shorter, self-contained sentences before publishing another video.</li>
+  </ul>
+  <p>Keep expectations realistic. A single video page will not change your visibility. Its value is that it adds a set of specific, consistent facts to a small, well-wired site — which is the condition under which any page becomes quote-worthy.</p>
+
+  <h2 id="mistakes">6. Five mistakes to avoid</h2>
+  <ul>
+    <li><strong>Video with no text.</strong> The most common and the most wasteful. A player is not a document.</li>
+    <li><strong>Raw auto-captions published as a transcript.</strong> They mishear product names and numbers, and wrong facts are worse than no facts.</li>
+    <li><strong>Generic titles.</strong> "Factory Tour 2026" tells an engine nothing; name the process or product in the title.</li>
+    <li><strong>Unsupported claims in narration.</strong> If the certificate or test report cannot be shown, do not put the number in the script.</li>
+    <li><strong>Facts that disagree with the rest of the site.</strong> Different capacity, lead time or company name across pages weakens the entity signal.</li>
+  </ul>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>Do AI search engines read factory videos directly?</strong><br>There is no public evidence that assistants reward a manufacturer for publishing a video, and no published ranking weights for VideoObject markup. Assistants sometimes surface video results and quote text they can fetch. Publish the video for people and the transcript for machines.</p>
+  <p><strong>Should I add VideoObject schema to a factory page?</strong><br>Yes, if the page genuinely has a video. Use accurate name, description, thumbnail, duration, upload date and URL, consistent with what a viewer sees. Markup describes a page; it does not force a citation.</p>
+  <p><strong>What should a factory video transcript actually say?</strong><br>The legal entity and location, what you make, the process steps shown, verifiable specifications, which compliance documents exist, and how sampling and lead times work. Specific, checkable sentences get quoted; "high quality" does not.</p>
+  <p><strong>How do I know whether the transcript helped?</strong><br>Track 20–40 buyer prompts monthly and record brand mentions and exact facts repeated. Check logs for crawler fetches too, but remember that a fetch proves discovery, not citation.</p>
+
+  <!-- HOOK 2: bottom, conversation starter with a different scenario -->
+  <div class="hook">
+    <h3>Testing an AI answer about your supplier?</h3>
+    <p>Send us the exact question and the answer you got. We will tell you plainly which statements are accurate, which need a document, and what we can put on the record — no jargon, no bluffing.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Checking%20an%20AI%20answer%20about%20your%20factory&body=Hi%20SSMug%20team%2C%0A%0AI%20saw%20this%20answer%20from%20an%20AI%20assistant%20about%20a%20drinkware%20supplier%3A%0A%0A%5Bpaste%20the%20answer%20here%5D%0A%0AQuestion%20I%20asked%3A%0A%0APlease%20confirm%20which%20facts%20are%20correct%2C%20which%20need%20a%20test%20report%20or%20certificate%2C%20and%20how%20you%20would%20document%20them.">✉️ Send us an answer to fact-check</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
