@@ -155,6 +155,8 @@
 - https://ssmug.com/blog/training-data-vs-retrieval-ai-citations-b2b.html — GEO guide for B2B manufacturers: how model training data differs from live retrieval in AI answers, what each path means for content, a retrieval-ready page structure and a 30-day measurement loop
 - https://ssmug.com/blog/chinese-new-year-2027-drinkware-order-planning.html — buyer's guide to planning custom drinkware orders around Chinese New Year 2027: official holiday dates, three supplier cutoffs, week-offset scheduling, MOQ and price effects, pre-holiday checklist, freight timing and five paste-in PO clauses
 - https://ssmug.com/blog/title-tags-meta-descriptions-ai-search-b2b.html — GEO field guide for B2B manufacturers: what title tags and meta descriptions still do in AI search, the honest boundary on AI ranking weights, four-surface consistency, rewrite examples, a 20-minute audit and a measurement loop
+- https://ssmug.com/blog/drinkware-ocean-freight-moisture-control-guide.html — buyer's guide to humidity damage in ocean-shipped drinkware: container rain, corrosion and tea staining, desiccant and packing controls, a pre-stuffing photo routine and five paste-in PO clauses
+- https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html — GEO guide for B2B manufacturers: what factory videos can and cannot do for AI visibility, four surfaces (video, HTML transcript, VideoObject schema, prose), transcript rewrite patterns, site wiring and a 30-day measurement loop
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
