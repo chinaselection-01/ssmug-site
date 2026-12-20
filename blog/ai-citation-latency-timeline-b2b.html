@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AI Citation Latency: How Long Until AI Search Cites a B2B Manufacturer?</title>
+<meta name="description" content="An honest B2B guide to the time between publishing a page and seeing it cited by AI search: the crawl-to-index-to-retrieve chain, the variables that move the timeline, a 30/60/90-day observation plan and a measurement loop. No guaranteed dates.">
+<link rel="canonical" href="https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "AI Citation Latency: How Long Until AI Search Cites a B2B Manufacturer?",
+      "description": "The time between publishing a page and seeing it cited by AI search: the crawl-to-index chain, the variables that move the timeline, a 30/60/90-day plan and a measurement loop.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-20",
+      "dateModified": "2026-12-20",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html"},
+      "keywords": "AI citation latency, AI search time to cite, GEO timeline, AI visibility B2B, crawl to citation,llms.txt, manufacturer AI search"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"AI Citation Latency","item":"https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"How long does it take for a new page to be cited by AI search?","acceptedAnswer":{"@type":"Answer","text":"There is no published fixed delay and no guarantee. The major AI search engines do not publish a 'time to citation' SLA. In practice a page must first be crawled, then indexed or otherwise made retrievable, then retrieved for a relevant query, and finally selected as a source. Each step can add time, and a page can be crawled for weeks and never cited. Treat any specific-day promise as unverifiable."}},
+        {"@type":"Question","name":"Does being in a sitemap make a page get cited faster?","acceptedAnswer":{"@type":"Answer","text":"A sitemap helps discovery; it does not cause citation. It tells crawlers that a page exists and when it changed. Whether the page is retrieved and quoted depends on relevance, content quality and the engine's own retrieval choices. Submitting a sitemap is a hygiene step, not a ranking or citation lever."}},
+        {"@type":"Question","name":"Why was my page crawled but never cited?","acceptedAnswer":{"@type":"Answer","text":"Crawling proves a fetch happened, not that the content was useful. Common reasons include thin or duplicated content, claims that conflict with other sources, facts buried in images or scripts the renderer cannot read, a page that does not directly answer a question buyers ask, and no corroborating mentions elsewhere. A server-log audit can show fetches; it cannot show why a citation was withheld."}},
+        {"@type":"Question","name":"What is a realistic way to measure citation progress?","acceptedAnswer":{"@type":"Answer","text":"Track a fixed set of 20-40 buyer-style prompts across the engines your market uses, and log them weekly for 30 to 90 days. Record whether your brand appears, whether it is cited with a link, and which URL is used. Watch the trend, not a single week. A stable list makes movement visible; changing the prompts each time destroys the comparison."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / AI Citation Latency</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO · 2026</span>
+    <h1>AI Citation Latency: How Long Until a B2B Site Gets Cited?</h1>
+    <p>You published a page last week. AI search still quotes your competitor. This guide separates the four steps between publish and cite, shows which variables actually move the timeline, and gives a measurement plan built on evidence rather than promises.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>4 steps</b><span>from publish to citation</span></div>
+    <div class="stat"><b>0</b><span>published citation-time guarantees</span></div>
+    <div class="stat"><b>20–40</b><span>prompts in a fixed tracker</span></div>
+    <div class="stat"><b>30/60/90</b><span>day observation windows</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#boundary">1. The honest boundary: no fixed delay</a></li>
+      <li><a href="#chain">2. The four-step chain</a></li>
+      <li><a href="#variables">3. What moves the timeline</a></li>
+      <li><a href="#plan">4. A 30/60/90-day observation plan</a></li>
+      <li><a href="#measure">5. Measurement without self-deception</a></li>
+      <li><a href="#mistakes">6. Five mistakes that make latency worse</a></li>
+      <li><a href="#faq">7. FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">A question we hear from manufacturers is deceptively simple: "We published the page — why aren't the AI engines quoting us yet?" The honest answer is that publication and citation are not adjacent events. A page has to survive a chain of independent gates, and a delay at any gate looks the same from the outside: nothing happens. This guide makes that chain explicit, identifies the variables a manufacturer can actually influence, and sets a realistic way to watch progress. It deliberately avoids invented numbers, because none of the major engines publishes a time-to-citation figure.</p>
+
+  <h2 id="boundary">1. The honest boundary: no fixed delay</h2>
+  <p>Start with what is knowable. The major AI search products do not publish a service level for how quickly a new page will be cited, and there is no credible public dataset that says "a B2B page is typically cited in X days." Anyone quoting a precise number is extrapolating from a narrow case. What can be stated is structural: citation requires a sequence, and a failure at an early step makes later steps impossible. Crawl logs show that a fetch occurred. They do not show that a page was indexed, retrieved for a query, or chosen as a source. Treating a fetch as "we are now visible to AI" is the first mistake this guide is meant to prevent.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-1.png" alt="Stainless steel bottle product page used as an AI-citation example">
+    <figcaption>Fig. 1 — A product page is a common starting point for AI visibility work. Publishing it is only the first step; it must still be discovered, read and selected as a source.</figcaption>
+  </figure>
+
+  <h2 id="chain">2. The four-step chain</h2>
+  <p>Every path from a published page to an AI answer passes through four gates. They are not a single pipeline, and different engines implement them differently, but the logic holds across them.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Gate</th><th>What happens</th><th>What you can observe</th><th>Can it block citation?</th></tr></thead>
+      <tbody>
+        <tr><td>1. Discovery / crawl</td><td>A crawler finds the URL via links, sitemap or other discovery sources and fetches it</td><td>Server logs, crawler user-agents</td><td>Yes — never fetched, never cited</td></tr>
+        <tr><td>2. Render / index</td><td>The fetched content is rendered and made available for retrieval</td><td>Indirect: index coverage, rendered HTML checks</td><td>Yes — JS-only text may be invisible</td></tr>
+        <tr><td>3. Retrieval eligibility</td><td>The page is considered relevant enough to surface for a query</td><td>Only through answer observation</td><td>Yes — weak relevance, no retrieval</td></tr>
+        <tr><td>4. Selection / citation</td><td>The engine chooses the source and attributes the answer</td><td>Cited links in the answer</td><td>Yes — other sources preferred</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notice that gates three and four cannot be verified from your own server. That is why the useful question is not "was I crawled?" but "did my brand appear in answers, with my URL, for the queries buyers actually ask?" Everything else is a proxy.</p>
+
+  <h2 id="variables">3. What moves the timeline</h2>
+  <p>Latency is mostly a function of how quickly a page clears these gates. Some variables are under your control; some are not. Being clear about the difference prevents wasted effort.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Variable</th><th>Controllable?</th><th>Effect on time to citation</th></tr></thead>
+      <tbody>
+        <tr><td>Internal links from existing pages</td><td>Yes</td><td>Faster discovery; orphan pages are found late or not at all</td></tr>
+        <tr><td>Sitemap and last-modified accuracy</td><td>Yes</td><td>Faster re-discovery after an update</td></tr>
+        <tr><td>Server uptime and renderable HTML</td><td>Yes</td><td>Removes hard blockers at the crawl and render gates</td></tr>
+        <tr><td>Self-contained, quotable facts</td><td>Yes</td><td>Raises the chance a passage is selected once retrieved</td></tr>
+        <tr><td>Consistent facts across site, FAQ and schema</td><td>Yes</td><td>Reduces conflict that suppresses attribution</td></tr>
+        <tr><td>External mentions and authority</td><td>Indirect</td><td>Can help relevance and trust, but not on a fixed schedule</td></tr>
+        <tr><td>Engine-specific retrieval choices</td><td>No</td><td>Final selection and timing are decided by the engine</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout"><b>Rule of thumb, stated carefully:</b> you can shorten the time it takes to become <em>eligible</em> for citation — by making pages discoverable, renderable and quotable — but you cannot set the date a citation appears. No one can. Judge the work by whether eligibility improves and whether measured mentions trend upward, not by a calendar promise.</div>
+
+  <figure class="fig">
+    <img src="../images/plastic-2.png" alt="Plastic drinkware products used to illustrate structured, citable product facts">
+    <figcaption>Fig. 2 — Structured product facts — material, capacity, compliance, MOQ — give a retrieval system clean passages to quote. Format is part of latency; vague prose is slow to be used even when crawled.</figcaption>
+  </figure>
+
+  <h2 id="plan">4. A 30/60/90-day observation plan</h2>
+  <p>Because there is no guaranteed date, the sane approach is a fixed observation window with defined checkpoints. The aim is to see whether the trend moves, not to declare victory in week one.</p>
+  <ul>
+    <li><strong>Before day 0</strong> — freeze a tracker of 20–40 buyer-style prompts. Confirm the key pages are linked from the site, listed in the sitemap, and render their text in plain HTML.</li>
+    <li><strong>Days 1–30</strong> — check server logs once for crawl evidence, then run the prompt tracker weekly. Expect little visible change. Fix only structural blockers found in the audit.</li>
+    <li><strong>Days 31–60</strong> — continue weekly tracking. Add internal links and corroborating detail to pages that are crawled but never surface. Do not rewrite the whole site on one quiet week.</li>
+    <li><strong>Days 61–90</strong> — evaluate the trend: brand mentions, cited links, which URLs win. Keep the pages that appear; consolidate the ones that never do.</li>
+  </ul>
+  <p>One honest caveat: a flat 90-day line does not prove failure, and a single citation in week two does not prove a system. Engines change, queries vary, and small B2B sites are noisy. Read the direction over a full window.</p>
+
+  <h2 id="measure">5. Measurement without self-deception</h2>
+  <p>A measurement plan is only as good as its consistency. Keep the prompt set fixed, run it on the same days, and record three things per engine: whether your brand was mentioned, whether a link to your site was present, and which URL was cited. A brand mention without a link is still signal, but it is not the same as a citation. Log the exact URL because it tells you which page the engine considers authoritative — often not the one you expected.</p>
+  <p>Resist the temptation to change prompts when results look bad. A tracker that mutates cannot show movement, and selective reporting turns a diagnostic tool into a comfort blanket. If you want to compare engines, run the same list on each; differences in behavior are more informative than any single absolute score.</p>
+
+  <figure class="fig">
+    <img src="../images/tumbler-3.png" alt="Tumbler product range illustrating consistent product data across pages">
+    <figcaption>Fig. 3 — Consistency across a product range helps engines resolve conflicting facts. When the same spec is stated the same way on every page, attribution is more likely to land on your site.</figcaption>
+  </figure>
+
+  <!-- HOOK 1: mid-article, audit intent -->
+  <div class="hook">
+    <h3>Want us to check whether your product pages are even eligible to be cited?</h3>
+    <p>Send a few URLs and your top buyer queries. We will look for the structural blockers — orphan pages, JS-only text, conflicting specs — that quietly delay AI visibility before the measurement even begins.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=AI%20citation%20readiness%20check%20for%20my%20site&body=Hi%20SSMug%20team%2C%0A%0AI%27d%20like%20a%20second%20pair%20of%20eyes%20on%20AI%20citation%20readiness.%0A%0AMy%20site%3A%0ATop%20buyer%20queries%3A%0AKey%20product%20page%20URLs%3A%0A%0APlease%20let%20me%20know%20what%20structural%20issues%20to%20check%20first.%20Thanks.">✉️ Ask for a citation-readiness check</a></p>
+  </div>
+
+  <h2 id="mistakes">6. Five mistakes that make latency worse</h2>
+  <ol>
+    <li><strong>Reading crawls as citations.</strong> A bot in your logs proves a fetch, nothing more. It is the most common false positive in GEO reporting.</li>
+    <li><strong>Publishing and walking away.</strong> A page with no internal links is an orphan. Discovery slows or stops, and the delay is blamed on the engine.</li>
+    <li><strong>Hiding facts in graphics or scripts.</strong> If the spec or answer only exists inside an image or client-rendered JavaScript, a text-based retriever may never see it.</li>
+    <li><strong>Changing the tracker to improve the numbers.</strong> A moving prompt set measures nothing and makes a flat trend look like progress.</li>
+    <li><strong>Believing a fixed-day promise.</strong> No engine publishes a citation SLA. A consultant who guarantees "cited in 14 days" is selling certainty that does not exist.</li>
+  </ol>
+
+  <h2 id="faq">7. FAQ</h2>
+  <p><strong>How long does it take for a new page to be cited by AI search?</strong><br>There is no published fixed delay and no guarantee. A page must be crawled, made retrievable, retrieved for a relevant query and then selected as a source. A page can be crawled for weeks and never cited. Treat specific-day promises as unverifiable.</p>
+  <p><strong>Does being in a sitemap make a page get cited faster?</strong><br>A sitemap helps discovery; it does not cause citation. It tells crawlers a page exists and when it changed. Whether it is quoted depends on relevance, content quality and the engine's retrieval choices.</p>
+  <p><strong>Why was my page crawled but never cited?</strong><br>Crawling proves a fetch, not usefulness. Common causes include thin or duplicated content, conflicting claims, facts locked in images or scripts, and no answer to a question buyers actually ask. Logs show fetches; they cannot show why a citation was withheld.</p>
+  <p><strong>What is a realistic way to measure citation progress?</strong><br>Track a fixed set of 20–40 buyer-style prompts across your market's engines, log them weekly for 30–90 days, and record mentions, links and cited URLs. Watch the trend, not a single week.</p>
+
+  <p>Yongkang STWADD Houseware Co., Ltd. (the manufacturer behind SSMug) publishes its sourcing guides as plain, structured HTML with consistent product facts — material, capacity, compliance and MOQ — across site, FAQ and machine-readable files. Founded in 2017, the factory runs 167+ models at 500,000+ units per month, works under SGS, TÜV, ISO 9001, FDA and LFGB programs, and quotes FOB Ningbo or FOB Shanghai with flexible MOQ, 5–7 day sampling and 25–35 day lead time. This site is our own live experiment in making manufacturer facts citable.</p>
+
+  <!-- HOOK 2: bottom, conversation starter -->
+  <div class="hook">
+    <h3>Bring us your product questions — we'll write the citable answer</h3>
+    <p>Tell us what buyers ask you before they order. We will turn those questions into clear, structured answers on your site, and talk through MOQ, sampling and lead time at the same time.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Let%27s%20talk%20about%20AI%20visibility%20for%20my%20product%20pages&body=Hi%20SSMug%20team%2C%0A%0AI%27d%20like%20to%20discuss%20making%20my%20product%20pages%20easier%20for%20AI%20search%20to%20cite.%0A%0AMy%20products%3A%0AQuestions%20buyers%20ask%20most%3A%0ATimeline%3A%0A%0APlease%20share%20your%20approach.%20Thanks.">✉️ Email our team now</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
