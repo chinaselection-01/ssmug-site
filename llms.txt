@@ -158,5 +158,9 @@
 - https://ssmug.com/blog/drinkware-ocean-freight-moisture-control-guide.html — buyer's guide to humidity damage in ocean-shipped drinkware: container rain, corrosion and tea staining, desiccant and packing controls, a pre-stuffing photo routine and five paste-in PO clauses
 - https://ssmug.com/blog/factory-video-transcripts-ai-citations-b2b.html — GEO guide for B2B manufacturers: what factory videos can and cannot do for AI visibility, four surfaces (video, HTML transcript, VideoObject schema, prose), transcript rewrite patterns, site wiring and a 30-day measurement loop
 
+
+- https://ssmug.com/blog/childrens-drinkware-safety-compliance-guide.html — buyer's guide to children's drinkware safety: CPSIA children's-product classification, lead/phthalate limits, CPC and tracking labels, when toy standards (ASTM F963 / EN 71) apply, food-contact rules, small-parts and drop checks, and a document checklist
+- https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html — GEO guide for B2B manufacturers: the four-step crawl-to-citation chain, controllable vs uncontrollable variables, a 30/60/90-day observation plan and a fixed-prompt measurement loop, with an honest no-guarantee boundary
+
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
