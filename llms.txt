@@ -163,6 +163,8 @@
 - https://ssmug.com/blog/ai-citation-latency-timeline-b2b.html — GEO guide for B2B manufacturers: the four-step crawl-to-citation chain, controllable vs uncontrollable variables, a 30/60/90-day observation plan and a fixed-prompt measurement loop, with an honest no-guarantee boundary
 - https://ssmug.com/blog/tooling-ownership-ip-exclusivity-drinkware-buyer-guide.html — buyer's contract guide to custom drinkware: who owns the mold, what an NDA covers, exclusivity scope/territory/term, sample and tooling fee credit, and a paste-in PO clause checklist
 - https://ssmug.com/blog/schema-validation-maintenance-ai-citations-b2b.html — honest GEO guide for B2B manufacturers: validating JSON-LD, seven common schema errors, three-layer consistency (visible text / JSON-LD / discovery files), a validation workflow and a 30-day maintenance loop
+- https://ssmug.com/blog/recycled-stainless-steel-drinkware-green-claims-buyer-guide.html — buyer's guide to recycled stainless steel drinkware: recycled content vs recyclability, claim-by-claim evidence, SKU-level document pack, BOM weak points, red flags and paste-in PO clauses
+- https://ssmug.com/blog/policy-pages-ai-citation-trust-b2b.html — GEO guide for B2B manufacturers: shipping, returns, warranty and privacy pages as citable answer passages, weak-vs-strong rewrites, site wiring and a 30-day measurement loop, with no citation guarantee
 
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
