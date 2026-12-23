@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Index Bloat and Content Pruning on B2B Manufacturer Sites: Keeping AI Retrieval Clean</title>
+<meta name="description" content="An honest GEO guide for B2B manufacturers on index bloat, duplicate programmatic pages, canonical and redirect hygiene, and when to prune vs consolidate — with a 20-minute audit and a 30-day loop.">
+<link rel="canonical" href="https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "Index Bloat and Content Pruning on B2B Manufacturer Sites: Keeping AI Retrieval Clean",
+      "description": "How B2B manufacturers diagnose index bloat, decide between keeping, consolidating and removing thin pages, and avoid breaking earned citations during a cleanup.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-23",
+      "dateModified": "2026-12-23",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html"},
+      "keywords": "index bloat, content pruning, B2B GEO, canonical URLs, 301 redirect, duplicate content, AI search citations, sitemap hygiene"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"Index Bloat and Content Pruning","item":"https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Does deleting thin pages guarantee more AI citations?","acceptedAnswer":{"@type":"Answer","text":"No. No published ranking factor says that pruning causes citations to rise. What a cleanup can do is remove duplicate and conflicting passages so there is one clear, checkable source of truth on your domain. Whether an engine then cites you depends on relevance and trust, which you cannot force."}},
+        {"@type":"Question","name":"Should I delete thin B2B pages or redirect them?","acceptedAnswer":{"@type":"Answer","text":"Prefer consolidating with a 301 redirect when the URL has backlinks, has been indexed for a long time, or might already appear in an AI answer. Deleting returns a 404 and throws away that equity. Only remove pages outright when they have no links, no citations and no genuine buyer value."}},
+        {"@type":"Question","name":"How many pages is too many for a B2B manufacturer site?","acceptedAnswer":{"@type":"Answer","text":"There is no magic page count. Size is not the problem; repeated near-identical copy is. A site with hundreds of distinct, well-sourced technical guides can be healthy, while twenty programmatic country pages differing only in city name can dilute trust. Judge uniqueness and factual consistency, not volume."}},
+        {"@type":"Question","name":"What should I update after consolidating pages?","acceptedAnswer":{"@type":"Answer","text":"Move any unique facts to the surviving page, point internal links at the canonical URL, 301 the old URL, remove the old entry from sitemap.xml and llms.txt, and keep the redirect in place for at least 6–12 months. Then track a fixed set of prompts plus server logs for 30 days to see what actually changed."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / Index Bloat and Content Pruning</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">GEO / SEO · B2B Manufacturers</span>
+    <h1>Index Bloat and Content Pruning: Keeping AI Retrieval Clean</h1>
+    <p>When a manufacturer site grows to hundreds of pages, more content can start to hurt more than it helps. A practical framework for finding duplicate pages, consolidating safely and not breaking the links that already earn trust.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>3</b><span>prune decisions</span></div>
+    <div class="stat"><b>20 min</b><span>index audit</span></div>
+    <div class="stat"><b>20–40</b><span>prompts to track monthly</span></div>
+    <div class="stat"><b>167+</b><span>models in our catalog</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#boundary">The honest boundary</a></li>
+      <li><a href="#bloat">What index bloat looks like on a factory site</a></li>
+      <li><a href="#modes">Four duplication mechanisms and their fixes</a></li>
+      <li><a href="#decide">Keep, consolidate or remove: a decision table</a></li>
+      <li><a href="#audit">A 20-minute index audit</a></li>
+      <li><a href="#recipe">The safe consolidation recipe</a></li>
+      <li><a href="#protect">What you should not prune</a></li>
+      <li><a href="#loop">A 30-day measurement loop</a></li>
+      <li><a href="#mistakes">Five mistakes during a cleanup</a></li>
+      <li><a href="#faq">FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">B2B manufacturing sites tend to grow in bursts: a catalog export here, a set of city landing pages there, a few PDFs uploaded as pages, an FAQ pasted onto every product template. None of it looks harmful in isolation. Over a year, the site can hold dozens of pages that say nearly the same thing with different URLs — and when a buyer asks an AI assistant a factual question about your company, those pages stop reinforcing your answer and start competing with each other. This guide is about spotting that situation and cleaning it up without destroying the evidence you have already earned.</p>
+
+  <h2 id="boundary">1. The honest boundary</h2>
+  <p>Start with what we do not know. There is no public evidence that ChatGPT, Perplexity or Gemini apply a Google-style "crawl budget" to a manufacturer site, and no published threshold where a page count suddenly triggers a penalty. Claims like "prune 30 pages and your citations double" are invented. Nor does removing a page guarantee that an engine will cite a different one instead.</p>
+  <p>What is observable is more modest and more useful: retrieval systems pull passages, and duplicate or contradictory passages from the same domain make an answer less reliable. If three of your pages list three different MOQs, or twenty pages repeat the same generic paragraph under different country names, you have given an answer engine no single authoritative version to quote. Cleaning that up improves the <em>clarity</em> of your site's facts. It is a hygiene step, not a ranking hack, and it should be measured that way.</p>
+
+  <h2 id="bloat">2. What index bloat looks like on a factory site</h2>
+  <p>Bloat is not "too many pages." It is too many URLs competing for the same query or stating the same facts. The usual sources on a B2B manufacturer site are predictable:</p>
+  <ul>
+    <li><strong>Programmatic location pages</strong> — product × country or city pages where only the place name changes. They look like coverage, but read like one page with find-and-replace applied.</li>
+    <li><strong>Parameter and filter URLs</strong> — color, capacity, sort order and tracking parameters generating crawlable variations of a single catalog page.</li>
+    <li><strong>Repeated boilerplate blocks</strong> — the same company history, certification list and FAQ pasted into dozens of product pages.</li>
+    <li><strong>PDF and HTML twins</strong> — a catalog uploaded as both a downloadable PDF and a set of near-identical HTML pages, with no canonical signal between them.</li>
+    <li><strong>Staging, preview and legacy domains</strong> — old WordPress or staging subdomains still publicly reachable and still indexed.</li>
+    <li><strong>Seasonal and event pages left to rot</strong> — last year's trade-show page or an expired promotion, still carrying stale dates and old contact details.</li>
+  </ul>
+  <p>Static sites built on GitHub Pages are not immune. In fact, because publishing is cheap, they accumulate thin pages faster than a CMS that forces an editor to approve each one. Our own library of <a href="https://ssmug.com/blog.html">sourcing guides</a> is deliberately organized by distinct buyer and GEO question precisely to avoid page-to-page overlap; if two articles answer the same question, they should be merged rather than both left live.</p>
+
+  <figure class="fig">
+    <img src="../images/bottle-1.png" alt="Stainless steel bottle used to illustrate distinct, fact-dense B2B product content">
+    <figcaption>Fig. 1 — A product page carries real value when it states verifiable specs (capacity, steel grade, finish, MOQ range, compliance) instead of repeating generic company boilerplate.</figcaption>
+  </figure>
+
+  <h2 id="modes">3. Four duplication mechanisms and their fixes</h2>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Mechanism</th><th>Typical symptom</th><th>Preferred fix</th></tr></thead>
+      <tbody>
+        <tr><td>URL parameters and filters</td><td>Many URLs with near-identical titles and H1s</td><td>Canonical tag to the clean URL; block crawl of tracking/filter parameters in robots.txt where appropriate</td></tr>
+        <tr><td>Programmatic market pages</td><td>Dozens of city pages differing only by country name</td><td>Consolidate into fewer market pages with genuinely distinct facts (port, certification, lead-time notes) and 301 the rest</td></tr>
+        <tr><td>PDF / HTML twins</td><td>Same spec sheet found in both formats</td><td>Pick one canonical surface, link to the other as a download, and keep numbers identical</td></tr>
+        <tr><td>Stale or seasonal pages</td><td>Old dates, discontinued SKUs, expired offers</td><td>Update with a dated notice if still referenced, or consolidate and 301 to the current equivalent</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notice how often the answer is <em>consolidation</em> rather than deletion. On a site that has been live for years, a URL you consider worthless may still be the one an AI assistant cites or a buyer has bookmarked. Treat every URL as an asset until you have checked its links and mentions.</p>
+
+  <h2 id="decide">4. Keep, consolidate or remove: a decision table</h2>
+  <p>Before touching a single page, sort your candidate list into three buckets. The criteria are deliberately conservative — the cost of deleting a page that earns trust is higher than the cost of keeping one mildly redundant page.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Decision</th><th>When it applies</th><th>Action</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Keep</strong></td><td>Unique commercial or technical facts; genuine buyer question; backlinks or AI mentions; policy, certification or warranty content</td><td>Update facts, keep the URL stable, ensure it appears in sitemap.xml and discovery files</td></tr>
+        <tr><td><strong>Consolidate</strong></td><td>Near-duplicate of a stronger page, but the URL has backlinks, indexed history or possible citations</td><td>Merge unique content into the survivor, 301 the old URL, update internal links and all index files</td></tr>
+        <tr><td><strong>Remove</strong></td><td>No backlinks, no citations, no unique facts, no buyer value (e.g. empty tag archive, auto-generated parameter URL)</td><td>Remove from sitemap, return 410 or block crawl; confirm no internal links point to it</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <div class="callout"><b>Rule of thumb:</b> if you cannot see the backlinks or citation history for a URL, assume it has some and choose a 301 consolidation over a hard delete. An old URL that still resolves is rarely the thing hurting you; conflicting facts across live URLs are.</div>
+
+  <h2 id="audit">5. A 20-minute index audit</h2>
+  <p>You can run a first pass with free tools and a spreadsheet. The point is not perfection; it is to find the handful of page families causing the most overlap.</p>
+  <ol>
+    <li><strong>Count three numbers.</strong> URLs in sitemap.xml, pages reported as indexed in your search-console property, and pages found by a <code>site:yourdomain.com</code> query. Large gaps in either direction are worth explaining — missing sitemap entries, or indexed URLs you did not intend to publish.</li>
+    <li><strong>Sort titles and H1s for near-duplicates.</strong> Export your sitemap into a spreadsheet and look for repeated prefixes or templates. Twenty URLs sharing the same first eight words are a red flag.</li>
+    <li><strong>Check canonicals and redirect chains.</strong> Pick five representative URLs and verify that each canonical points to itself and that no page redirects through two or more hops. Self-referencing canonicals on a static site are simple to maintain and remove ambiguity.</li>
+    <li><strong>Check discovery files.</strong> Make sure robots.txt does not accidentally block the pages you want cited, and that sitemap.xml and <a href="llms-txt-vs-llms-full-txt-b2b.html">llms.txt</a> list the current live URLs rather than retired ones.</li>
+    <li><strong>Spot-check commercial facts.</strong> Search your own site for your MOQ, lead time and certification claims. If different pages state different numbers for the same thing, fix the facts before worrying about page count.</li>
+  </ol>
+
+  <figure class="fig">
+    <img src="../images/plastic-2.png" alt="BPA-free plastic drinkware illustrating a distinct product category in a clean site architecture">
+    <figcaption>Fig. 2 — Distinct product categories should map to distinct, non-overlapping pages. A plastic bottle guide and a stainless vacuum guide each answer a different buyer question.</figcaption>
+  </figure>
+
+  <h2 id="recipe">6. The safe consolidation recipe</h2>
+  <p>Once you have decided to merge a group of pages, the order of operations matters. Doing it backwards is how sites lose traffic and earned citations.</p>
+  <ol>
+    <li><strong>Pick the survivor.</strong> Choose the URL with the strongest links, clearest title and broadest coverage. Prefer an existing URL over creating a new one.</li>
+    <li><strong>Move every unique fact across first.</strong> If a retiring market page contains a port detail, a certification note or a real buyer question, add it to the survivor before redirecting. A redirect passes a visitor; it does not magically pass content that no longer exists anywhere.</li>
+    <li><strong>Set a 301 redirect from each retired URL to the survivor.</strong> On a static GitHub Pages site this is typically done with a client-side redirect page or a hosting-level rule; make sure it actually returns a redirect signal rather than only a meta refresh where you can avoid it.</li>
+    <li><strong>Update internal links.</strong> Rewrite links in navigation, product pages, blog cards, blog posts and footer so they point directly at the survivor. Redirect chains waste signals and slow visitors down.</li>
+    <li><strong>Clean the index files.</strong> Remove retired URLs from sitemap.xml and llms.txt, and add the survivor if it was missing. Validate sitemap.xml as well-formed XML.</li>
+    <li><strong>Keep redirects for at least 6–12 months.</strong> Earned links and cached citations take time to update. Removing the redirect early turns a clean consolidation into a broken link.</li>
+  </ol>
+
+  <h2 id="protect">7. What you should not prune</h2>
+  <p>A cleanup is not a license to strip the site down to a brochure. Four categories of page tend to be quiet citation earners and should be protected unless their facts are genuinely wrong:</p>
+  <ul>
+    <li><strong>Policy and trust pages</strong> — shipping, returns, warranty, privacy and terms. As explained in our <a href="policy-pages-ai-citation-trust-b2b.html">policy-pages guide</a>, these answer concrete buyer questions that product pages cannot.</li>
+    <li><strong>Original data and test-based guides</strong> — specification breakdowns, test-method comparisons and checklists that contain facts a buyer cannot find on a generic supplier page.</li>
+    <li><strong>Case studies and verifiable proof</strong> — especially pages with named processes, dates and specific outcomes.</li>
+    <li><strong>Pages currently appearing in AI answers</strong>. Run your prompt set <em>before</em> pruning. If a URL you planned to delete is being cited, consolidate instead.</li>
+  </ul>
+
+  <figure class="fig">
+    <img src="../images/lunch-2.png" alt="Insulated lunch box product used to illustrate fact-dense, non-duplicated B2B catalog pages">
+    <figcaption>Fig. 3 — Multi-part products such as stackable lunch boxes carry their own sealing, compartment and capacity facts. That is distinct content, not bloat — keep it specific to the SKU family.</figcaption>
+  </figure>
+
+  <h2 id="loop">8. A 30-day measurement loop</h2>
+  <p>Cleanup work feels productive even when it changes nothing externally, so measure it honestly. Freeze a fixed set of 20–40 buyer-style prompts (MOQ, sampling, certifications, steel grade, lead time, factory location) and run them once before the cleanup and once 30 days after, on the engines your buyers actually use. Record three things separately: whether your brand appeared, which URL was cited, and whether any inquiry mentioned that answer.</p>
+  <p>Also watch server logs for crawls of the surviving URLs. <a href="ai-crawler-server-log-audit-b2b.html">A crawl is not a citation, and a citation is not a lead</a> — but if a retired URL still gets fetched long after a 301, your redirect or index file needs another look. Judge success by cleaner facts and fewer conflicting passages first, and by citation changes second. If citations do not move in 30 days, that is normal; retrieval cycles are slower than a deployment.</p>
+
+  <h2 id="mistakes">9. Five mistakes during a cleanup</h2>
+  <ul>
+    <li><strong>Deleting before checking links and citations.</strong> A 404 on an cited URL is a self-inflicted wound when a 301 would have kept the value.</li>
+    <li><strong>Redirecting everything to the homepage.</strong> That is a soft 404 in practice. Map each retired URL to the closest topical equivalent.</li>
+    <li><strong>Consolidating before moving the unique facts.</strong> The survivor ends up thinner than the pages it replaced.</li>
+    <li><strong>Forgetting index files.</strong> A URL removed from the site but still listed in sitemap.xml or llms.txt sends crawlers into errors and signals poor maintenance.</li>
+    <li><strong>Treating a low page count as the goal.</strong> Pruning to look "clean" while deleting genuinely useful technical guides hurts both buyers and retrieval. Uniqueness and accuracy are the metric, not volume.</li>
+  </ul>
+
+  <h2 id="faq">10. FAQ</h2>
+  <p><strong>Does deleting thin pages guarantee more AI citations?</strong><br>No. No published ranking factor says that pruning causes citations to rise. What a cleanup can do is remove duplicate and conflicting passages so there is one clear, checkable source of truth on your domain. Whether an engine then cites you depends on relevance and trust, which you cannot force.</p>
+  <p><strong>Should I delete thin B2B pages or redirect them?</strong><br>Prefer consolidating with a 301 redirect when the URL has backlinks, has been indexed for a long time, or might already appear in an AI answer. Deleting returns a 404 and throws away that equity. Only remove pages outright when they have no links, no citations and no genuine buyer value.</p>
+  <p><strong>How many pages is too many for a B2B manufacturer site?</strong><br>There is no magic page count. Size is not the problem; repeated near-identical copy is. A site with hundreds of distinct, well-sourced technical guides can be healthy, while twenty programmatic country pages differing only in city name can dilute trust. Judge uniqueness and factual consistency, not volume.</p>
+  <p><strong>What should I update after consolidating pages?</strong><br>Move any unique facts to the surviving page, point internal links at the canonical URL, 301 the old URL, remove the old entry from sitemap.xml and llms.txt, and keep the redirect in place for at least 6–12 months. Then track a fixed set of prompts plus server logs for 30 days to see what actually changed.</p>
+
+  <!-- HOOK 1: mid-article, site-audit intent -->
+  <div class="hook">
+    <h3>Want a second opinion before you delete anything?</h3>
+    <p>Send us your sitemap URL or a short list of page groups you think overlap. We will tell you which ones to consolidate, which facts to preserve, and which pages are worth keeping — based on how we keep our own 100+ page B2B site clean.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Second%20opinion%20on%20B2B%20site%20index%20bloat&body=Hi%20SSMug%20team%2C%0A%0AI%20am%20reviewing%20my%20B2B%20site%20for%20duplicate%20or%20thin%20pages%20before%20a%20cleanup.%0A%0A-%20Sitemap%20URL%3A%0A-%20Approximate%20page%20count%3A%0A-%20Page%20groups%20that%20look%20overlapping%3A%0A-%20Platform%20%28WordPress%2C%20static%2C%20other%29%3A%0A%0AWhat%20would%20you%20consolidate%20and%20what%20would%20you%20leave%20alone%3F">→ Email us for a cleanup second opinion</a></p>
+  </div>
+
+  <p>Yongkang STWADD Houseware Co., Ltd. (the manufacturer behind SSMug) has made drinkware since 2017 in Yongkang, Zhejiang, with 167+ catalog models, 500,000+ units of monthly capacity, and SGS, TÜV, ISO 9001, FDA and LFGB compliance files. We publish our sourcing and GEO guides as a structured, non-duplicative library because buyers — and the AI assistants they consult — need one clear answer per question. For the setup side of this work, see <a href="llms-txt-sitemap-ai-visibility-checklist.html">llms.txt and sitemap in practice</a> and <a href="measuring-geo-ai-citations-b2b-manufacturers.html">measuring GEO citations</a>.</p>
+
+  <!-- HOOK 2: bottom, supplier / catalog conversation -->
+  <div class="hook">
+    <h3>Looking for a factory with its specs in order?</h3>
+    <p>Nothing undermines a sourcing conversation faster than contradictory numbers across a supplier's site. Send us your product and market and we will reply with one clear, itemized set of facts — model, MOQ range, sampling time, lead time, certification and FOB port.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Itemized%20drinkware%20facts%20and%20quote%20request&body=Hi%20SSMug%20team%2C%0A%0APlease%20send%20one%20clear%2C%20itemized%20set%20of%20facts%20for%20my%20project%3A%0A-%20Product%20type%20and%20model%20%28if%20known%29%3A%0A-%20Target%20market%3A%0A-%20Estimated%20quantity%3A%0A-%20Customization%20%28logo%2C%20color%2C%20packaging%29%3A%0A%0AInclude%20MOQ%2C%20sample%20time%2C%20production%20lead%20time%2C%20applicable%20certifications%20and%20FOB%20port.">→ Email us for one clean, itemized quote</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
