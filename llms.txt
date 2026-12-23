@@ -166,5 +166,7 @@
 - https://ssmug.com/blog/recycled-stainless-steel-drinkware-green-claims-buyer-guide.html — buyer's guide to recycled stainless steel drinkware: recycled content vs recyclability, claim-by-claim evidence, SKU-level document pack, BOM weak points, red flags and paste-in PO clauses
 - https://ssmug.com/blog/policy-pages-ai-citation-trust-b2b.html — GEO guide for B2B manufacturers: shipping, returns, warranty and privacy pages as citable answer passages, weak-vs-strong rewrites, site wiring and a 30-day measurement loop, with no citation guarantee
 
+- https://ssmug.com/blog/drinkware-powder-coating-durability-tests-buyer-guide.html — B2B buyer's guide to powder coating durability on custom drinkware: adhesion, impact, salt-spray and UV test methods, acceptance criteria, color-drift control and a paste-in PO spec block
+- https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html — honest GEO guide for B2B manufacturers: diagnosing duplicate and thin pages, a keep/consolidate/remove decision table, safe 301 consolidation, a 20-minute index audit and a 30-day measurement loop
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
