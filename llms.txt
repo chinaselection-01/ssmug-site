@@ -168,5 +168,8 @@
 
 - https://ssmug.com/blog/drinkware-powder-coating-durability-tests-buyer-guide.html — B2B buyer's guide to powder coating durability on custom drinkware: adhesion, impact, salt-spray and UV test methods, acceptance criteria, color-drift control and a paste-in PO spec block
 - https://ssmug.com/blog/index-bloat-content-pruning-ai-citations-b2b.html — honest GEO guide for B2B manufacturers: diagnosing duplicate and thin pages, a keep/consolidate/remove decision table, safe 301 consolidation, a 20-minute index audit and a 30-day measurement loop
+
+- https://ssmug.com/blog/stainless-steel-rust-tea-staining-passivation-buyer-guide.html — B2B buyer's guide to orange spots on stainless steel drinkware: free-iron contamination, tea staining and chloride pitting, what passivation does and does not fix, verification tests ranked by value and a paste-in PO corrosion spec
+- https://ssmug.com/blog/javascript-rendering-ai-crawlers-b2b.html — honest GEO guide for B2B manufacturers: four surfaces a crawler may see, five JS patterns that hide product facts, static HTML vs SSR, a 20-minute no-JS audit and a 30-day measurement loop
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
