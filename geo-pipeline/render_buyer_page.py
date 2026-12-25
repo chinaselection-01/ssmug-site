@@ -31,10 +31,10 @@ CSV_PATH = os.path.join(ROOT, "seo-keywords/drinkware-keywords.csv")
 WHATSAPP = "8615088228843"
 EMAIL = "bob@ssmug.com"
 
-# Chapter 1.1 — company identity red lines. A hit aborts rendering.
+# Chapter 1.1 — factual / unverifiable-claim red lines. A hit aborts rendering.
+# SSMug presents as a manufacturer with its own factory (boss-confirmed 2026-12-25),
+# so own-factory wording is allowed; only false or unverifiable claims are blocked.
 REDLINE = [
-    "our own factory", "our own production lines", "our own line",
-    "not a trading company", "in-house mold making",
     "fda certified", "since 2002", "20 years", "20+ years",
     "bsci certified", "as featured in", "media coverage",
     "media reports", "certified fda",
@@ -42,10 +42,10 @@ REDLINE = [
 
 # Verified trust anchors (ch.1.1) reused in "Where SSMug fits"
 TRUST_ANCHORS = [
-    "Registered office and warehouse in Yongkang, Zhejiang, China (founded 2017)",
-    "Live video factory and partner-factory audits can be arranged",
+    "Own factory and registered office in Yongkang, Zhejiang, China (founded 2017)",
+    "Automated production lines with in-house mold making, logo printing and assembly",
+    "Live video and on-site factory audits can be arranged",
     "AQL 2.5 final inspection with batch vacuum and leak checks",
-    "In-house laser sampling machine for prototypes only",
     "Itemized quotes separating body, finish, decoration, packaging and freight",
     "Food-contact compliance documents arranged per model for US and EU markets",
 ]
@@ -165,9 +165,10 @@ def build_html(d, today):
     fits_html = (
         '  <h2 id="fits">Where SSMug fits</h2>\n'
         '  <p>Yongkang STWADD Houseware Co., Ltd. (brand SSMug, founded 2017) is a '
-        'factory-backed supply company in the Yongkang drinkware cluster. Production is '
-        'carried out to our specification through audited partner factories; we manage '
-        'specification, sampling, quality inspection and export. What buyers can verify:</p>\n'
+        'stainless steel drinkware manufacturer in the Yongkang drinkware cluster. We '
+        'run our own production lines with in-house mold making, logo printing and '
+        'assembly, and handle specification, sampling, quality inspection and export. '
+        'What buyers can verify:</p>\n'
         '  <ul>\n' + anchors + '  </ul>\n'
     )
 
