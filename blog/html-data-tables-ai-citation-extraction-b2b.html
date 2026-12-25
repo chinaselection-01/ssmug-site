@@ -1,0 +1,234 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HTML Data Tables as AI Citation Units: A Practical Guide for B2B Manufacturers</title>
+<meta name="description" content="How B2B manufacturers should design visible HTML tables so AI search engines can extract accurate specs, MOQs, lead times and comparisons. Six design rules, weak-vs-strong rewrites, five core tables and a 20-minute audit.">
+<link rel="canonical" href="https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html">
+<link rel="stylesheet" href="../assets/css/style.css">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "BlogPosting",
+      "headline": "HTML Data Tables as AI Citation Units: A Practical Guide for B2B Manufacturers",
+      "description": "A practical GEO guide to designing visible HTML tables that AI search engines can parse accurately: six rules, weak-vs-strong rewrites, five core B2B tables, JSON-LD division of labor and a 20-minute audit.",
+      "author": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "publisher": {"@type":"Organization","@id":"https://ssmug.com/#organization","name":"SSMug"},
+      "datePublished": "2026-12-25",
+      "dateModified": "2026-12-25",
+      "mainEntityOfPage": {"@type":"WebPage","@id":"https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html"},
+      "keywords": "HTML tables AI citations, structured data tables GEO, B2B specification tables, extractable content manufacturer, MOQ table AI search, answer engine optimization"
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html#breadcrumb",
+      "itemListElement": [
+        {"@type":"ListItem","position":1,"name":"Home","item":"https://ssmug.com/"},
+        {"@type":"ListItem","position":2,"name":"Blog","item":"https://ssmug.com/blog.html"},
+        {"@type":"ListItem","position":3,"name":"HTML Data Tables as AI Citation Units","item":"https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html"}
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html#faq",
+      "mainEntity": [
+        {"@type":"Question","name":"Do AI search engines give ranking bonus points for HTML tables?","acceptedAnswer":{"@type":"Answer","text":"No AI search provider publishes a ranking weight for HTML tables, and there is no evidence that adding a table forces a citation. The practical value is accuracy and extractability: a well-labeled table binds each value to its row and column header, so a retrieval system is less likely to detach a number from its unit, material or product type when it quotes you. Treat tables as fact hygiene, not a ranking trick."}},
+        {"@type":"Question","name":"Should spec tables be HTML or images / PDFs?","acceptedAnswer":{"@type":"Answer","text":"Put the authoritative table in plain HTML so it arrives in the first response and can be read by any fetcher. Images, PDFs and spreadsheets can be offered as downloads for convenience, but they are not a substitute for HTML text. A specification that exists only inside a JPEG or a linked catalog is invisible to a fetcher that does not parse images or documents."}},
+        {"@type":"Question","name":"Do I need JSON-LD if I already have good HTML tables?","acceptedAnswer":{"@type":"Answer","text":"They do different jobs. Visible HTML tables are readable by both humans and machines and are the source of truth an answer engine can quote. JSON-LD gives explicit machine-readable entity, Product and FAQ statements in the same response. Keep the two consistent: if your HTML table says sampling is 5–7 days, your structured data and llms.txt should not say something else. Never put a fact in JSON-LD that is absent from the visible page."}},
+        {"@type":"Question","name":"How many tables should a B2B manufacturer site have?","acceptedAnswer":{"@type":"Answer","text":"There is no ideal count. Start with five core table types where buyers ask precise questions: product specifications, MOQ and lead time by product type, option or process comparisons, market compliance, and step-by-step production or ordering timelines. Publish them on the page where the buyer would ask that question, and keep every row current."}}
+      ]
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<header class="site"><div class="container nav">
+  <div class="logo">SS<span>Mug</span></div>
+  <nav><ul><li><a href="../index.html">Home</a></li><li><a href="../products.html">Products</a></li><li><a href="../about.html">Factory</a></li><li><a href="../blog.html">Blog</a></li><li><a href="../faq.html">FAQ</a></li><li><a href="../contact.html" class="btn btn-steel">Get a Quote</a></li></ul></nav>
+  <button class="menu-btn" aria-label="menu">☰</button>
+</div></header>
+
+<div class="container"><div class="crumb"><a href="../index.html">Home</a> / <a href="../blog.html">Blog</a> / HTML Data Tables as AI Citation Units</div></div>
+
+<section class="hero" style="padding:54px 0 46px">
+  <div class="container">
+    <span class="badge">SEO / GEO · Content Design</span>
+    <h1>HTML Data Tables as AI Citation Units</h1>
+    <p>A table is not decoration. Built properly, it binds every number to its product, unit and condition — so an AI answer engine quotes your MOQ and specs accurately instead of inventing or dropping the context.</p>
+  </div>
+</section>
+
+<section style="padding-top:18px"><div class="container article">
+
+  <div class="stats">
+    <div class="stat"><b>6</b><span>table design rules</span></div>
+    <div class="stat"><b>5</b><span>core B2B table types</span></div>
+    <div class="stat"><b>20 min</b><span>basic table audit</span></div>
+    <div class="stat"><b>0</b><span>published table-citation guarantees</span></div>
+  </div>
+
+  <div class="toc">
+    <h4>In this guide</h4>
+    <ol>
+      <li><a href="#boundary">1. First, an honest boundary</a></li>
+      <li><a href="#why">2. Why tables behave differently from prose</a></li>
+      <li><a href="#rules">3. Six rules for extractable tables</a></li>
+      <li><a href="#rewrites">4. Weak vs strong table rewrites</a></li>
+      <li><a href="#five">5. Five tables every manufacturer should publish</a></li>
+      <li><a href="#schema">6. Tables and JSON-LD: division of labor</a></li>
+      <li><a href="#audit">7. A 20-minute table audit</a></li>
+      <li><a href="#measure">8. A 30-day measurement loop</a></li>
+      <li><a href="#mistakes">9. Five mistakes to avoid</a></li>
+      <li><a href="#faq">10. FAQ</a></li>
+    </ol>
+  </div>
+
+  <p class="lead">Ask an AI search engine about a supplier's minimum order quantity, lead time or 304-vs-316 difference and watch what happens when the underlying page is a wall of marketing prose. Numbers get detached from their conditions, units disappear, or the engine declines to quote a specific figure at all. Visible HTML tables are the simplest, cheapest hygiene fix a B2B manufacturer has. This guide explains what they do well, what they cannot do, and exactly how to write them.</p>
+
+  <h2 id="boundary">1. First, an honest boundary</h2>
+  <p>Let's clear up the claim before the tactics. <strong>No AI search provider publishes a ranking weight for HTML tables, and no format forces a citation.</strong> There is no "add a table to rank in ChatGPT" switch. Whether an engine cites you still depends on entity clarity, crawl access, whether a prompt matches what you offer, corroboration elsewhere on the web, and plain luck in retrieval selection.</p>
+  <p>What tables genuinely improve is <strong>factual fidelity</strong>. When a retrieval system lifts a passage from your page, a well-structured table keeps each value tied to its row label, column header and unit. That reduces the two errors that hurt B2B suppliers most: quoting a number without its condition ("500" with no "pcs per SKU, ODM stock shape") and mixing up two entities ("MOQ 1,000" attached to the wrong product line). In a category where an inaccurate quote can cost a real order — or trigger a compliance dispute — that is worth doing properly.</p>
+
+  <h2 id="why">2. Why tables behave differently from prose</h2>
+  <p>Prose is linear; a table is a grid of explicit relationships. Consider a sentence such as "Sampling takes 5–7 days and production 25–35 days, though custom tooling can add time." A retrieval chunker may split that sentence, and an answer engine may report "25–35 days" without the "after deposit" qualifier that appears two clauses later. A table forces the qualifiers into column headers where they stay attached to the row.</p>
+  <p>This connects to <a href="content-chunking-passage-retrieval-ai-citations.html">content chunking and passage retrieval</a>: a clean table row is a naturally self-contained unit, which is also the theme of our <a href="self-contained-sentences-ai-citations.html">self-contained sentences guide</a>. Tables also help human buyers scan fast, which is why they overlap with <a href="comparison-content-ai-citations.html">comparison content</a> without being the same thing — comparison is a content angle; the HTML table is the format that carries it.</p>
+
+  <figure class="fig">
+    <img src="../images/tumbler-2.png" alt="Insulated tumbler used to illustrate product specification tables for AI retrieval">
+    <figcaption>Fig. 1 — A single product can carry a dozen quotable facts (capacity, steel grade, lid type, finish, MOQ wording). A spec table binds each one to the right model instead of scattering them across paragraphs.</figcaption>
+  </figure>
+
+  <h2 id="rules">3. Six rules for extractable tables</h2>
+  <p>These rules are engineering habits, not secrets. They apply equally to product specs, MOQ tiers, compliance matrices and process timelines.</p>
+  <ol>
+    <li><strong>Use real <code>&lt;table&gt;</code> markup with <code>&lt;thead&gt;</code> and <code>&lt;th&gt;</code> headers.</strong> A grid drawn with CSS divs, or a screenshot of a spreadsheet, has no column semantics. Use native HTML table elements and a <code>&lt;caption&gt;</code> or a heading right above that states what the table covers.</li>
+    <li><strong>Put units and conditions in the header, not only in the cells.</strong> "MOQ (pcs / SKU, ODM stock shape)" beats repeating "pcs" in twenty cells. If a condition applies to the whole table — for example "indicative industry ranges, confirmed per inquiry" — state it in the caption or the sentence immediately before the table.</li>
+    <li><strong>One fact per cell; no merged headers or multi-value surprises.</strong> Avoid <code>colspan</code> and <code>rowspan</code> for anything a machine needs to interpret. "500–1,000 pcs" is a range; "500 pcs + new mold" bundles two facts and invites misquoting. Split them.</li>
+    <li><strong>Make each row self-identifying.</strong> Start every row with the product type, market or stage name. A row that begins with a bare "500–1,000" has no entity attached if it is lifted out of context.</li>
+    <li><strong>Prefer ranges with a caveat over false precision.</strong> For commercial terms like MOQ, price or tooling, publish typical industry ranges and invite an inquiry for the exact figure. A made-up exact number is both a commercial risk and a <a href="ai-citation-fact-hygiene-b2b-manufacturers.html">fact-hygiene</a> liability.</li>
+    <li><strong>Keep the table in the first HTML response.</strong> Server-render or publish it statically; do not inject rows with client-side JavaScript or load them from an API. See our <a href="javascript-rendering-ai-crawlers-b2b.html">JavaScript rendering guide</a> for why that matters.</li>
+  </ol>
+
+  <figure class="fig">
+    <img src="../images/bottle-3.png" alt="Stainless steel water bottle illustrating a multi-SKU specification matrix">
+    <figcaption>Fig. 2 — In a multi-SKU catalog, consistent column structure matters more than table count. Use the same header order across product pages so both buyers and machines can compare rows reliably.</figcaption>
+  </figure>
+
+  <h2 id="rewrites">4. Weak vs strong table rewrites</h2>
+  <p>Here is what the six rules look like in practice. The "weak" version is not unusual on factory sites — it is simply ambiguous once a value is extracted.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Weak table</th><th>Why it fails extraction</th><th>Strong rewrite</th></tr></thead>
+      <tbody>
+        <tr><td>Lead time: 25–35 days</td><td>No start event, no product scope; easily quoted as a promise from order date</td><td>Mass production (after deposit, stock-shape SKU): 25–35 days; rush options on request</td></tr>
+        <tr><td>MOQ: negotiable</td><td>No unit, no SKU basis, no product distinction; unquotable</td><td>ODM stock shape, typical industry range: 500–1,000 pcs per SKU; exact MOQ confirmed per inquiry</td></tr>
+        <tr><td>Material: 304 / 316</td><td>Two grades in one cell with no product mapping</td><td>Body grade by model: 304 standard; 316 on specified outdoor flask models — confirm per SKU</td></tr>
+        <tr><td>Cert: FDA, LFGB</td><td>No scope for plastic parts vs steel; may imply coverage it does not have</td><td>Compliance files supplied per shipment; food-contact documentation for steel and lid / gasket / straw components; confirm by market</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Notice the pattern: the strong column adds a <em>subject</em>, a <em>unit or condition</em>, and a <em>scope boundary</em>. None of that is marketing fluff — it is the difference between a quote that wins trust and one that triggers a correction email.</p>
+
+  <h2 id="five">5. Five tables every manufacturer should publish</h2>
+  <p>You do not need dozens of tables. Start with the five types that map to the questions buyers and answer engines actually ask, and place each on the page where that question naturally comes up.</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Table type</th><th>Facts it carries</th><th>Typical buyer question it answers</th><th>Where to put it</th></tr></thead>
+      <tbody>
+        <tr><td>Product specification matrix</td><td>Model, capacity, steel grade, wall construction, lid type, finish options</td><td>"Which 316 stainless flask models are available?"</td><td>Product / category pages</td></tr>
+        <tr><td>MOQ &amp; lead-time by product type</td><td>Product type, typical MOQ range, tooling requirement, sampling and production windows</td><td>"What is the MOQ for private-label tumblers?"</td><td>FAQ, OEM/ODM, buyer-guide pages</td></tr>
+        <tr><td>Option or process comparison</td><td>Decoration method, lid type or finish vs durability, cleanup, suitability</td><td>"Laser engraving vs screen printing — which lasts?"</td><td>Comparison guides</td></tr>
+        <tr><td>Market compliance matrix</td><td>Destination market, food-contact and labeling requirements, documents supplied</td><td>"What certificates do I need for EU / US drinkware?"</td><td>Compliance / FAQ pages</td></tr>
+        <tr><td>Ordering or production timeline</td><td>Stage, typical duration, owner (factory vs buyer), gate before next step</td><td>"How long from sample to shipment?"</td><td>Process / about pages</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Publish ranges and process facts you can stand behind, and direct buyers to <a href="publishing-citable-commercial-facts-b2b-manufacturers.html">commercial facts</a> and an itemized quote for anything SKU-specific. Our own <a href="../faq.html">FAQ</a> and <a href="../llms.txt">llms.txt</a> follow the same rule: verified company facts stated plainly, commercial variables left to an inquiry.</p>
+
+  <figure class="fig">
+    <img src="../images/lunch-1.png" alt="Insulated stainless steel lunch box used to illustrate structured multi-component specification rows">
+    <figcaption>Fig. 3 — Multi-part products such as a 3-tier lunch box benefit most from row-per-variant tables: tiers, capacity, gasket material and packing count each need their own labeled cell.</figcaption>
+  </figure>
+
+  <div class="callout"><b>Honest boundary:</b> a clean table makes your facts <em>extractable</em>, not <em>selected</em>. It will not manufacture demand for an irrelevant SKU or override a stronger competitor's authority. See our <a href="b2b-manufacturer-geo-citation-playbook.html">GEO playbook</a> for the wider system tables sit inside.</div>
+
+  <h2 id="schema">6. Tables and JSON-LD: division of labor</h2>
+  <p>A recurring question is whether JSON-LD replaces the need for good HTML tables. It does not — and the reverse is also true. Visible tables are the human-facing source of truth and the text an answer engine can quote. JSON-LD is an explicit machine-readable layer that states entity identity, Product attributes and FAQ question-and-answer pairs in the same response.</p>
+  <p>The rule that matters is <strong>consistency across every surface</strong>: your visible table, your JSON-LD, your <a href="llms-txt-sitemap-ai-visibility-checklist.html">llms.txt</a> and your product catalog must agree. If a table says sampling is 5–7 days while a schema block says 10 days, you have created a contradiction that damages trust. Our guides on the <a href="manufacturer-structured-data-schema-cookbook.html">structured data cookbook</a> and <a href="schema-validation-maintenance-ai-citations-b2b.html">schema validation and maintenance</a> cover the markup side in detail; treat this article as the visible-text half of the same job.</p>
+
+  <h2 id="audit">7. A 20-minute table audit</h2>
+  <p>Take your three highest-value pages — a flagship product page, an OEM/ODM or MOQ page, and an FAQ or compliance page — and check every table on them against this list:</p>
+  <ol>
+    <li>Fetch the raw HTML with <code>curl -sL</code>. Confirm the table markup is present in the first response and not built by JavaScript.</li>
+    <li>Check for <code>&lt;thead&gt;</code>, <code>&lt;th&gt;</code> and a descriptive heading or caption. Flag any CSS-drawn grid or pasted image of a spreadsheet.</li>
+    <li>Read one cell in isolation with its row label and column header. Can a stranger tell what product, unit and condition it belongs to? If not, rewrite the header.</li>
+    <li>Look for merged cells, multi-value cells, and exact numbers stated without a range or inquiry caveat.</li>
+    <li>Compare each number against JSON-LD, llms.txt, the product catalog and your latest quotation sheet. Fix every mismatch — stale facts are worse than missing ones.</li>
+  </ol>
+  <p>Write the fixes as a short, dated checklist. Most sites clear the first pass in one afternoon, then only need a review when product lines, certifications or lead times change.</p>
+
+  <!-- HOOK 1: mid-article, structural example / benchmark intent -->
+  <div class="hook">
+    <h3>Want to see how we structure our own spec and MOQ tables?</h3>
+    <p>Our catalog, FAQ and buyer guides are built as plain static HTML with labeled tables and matching structured data. Email us if you want a concrete example of a spec matrix or a sample itemized quote layout — or if you are ready to price a drinkware line.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Example%20spec%20table%20layout%20%2F%20drinkware%20quote&body=Hi%20SSMug%20team%2C%0A%0AI%20read%20your%20guide%20on%20HTML%20data%20tables%20for%20AI%20citation.%0A%0A-%20Please%20send%20an%20example%20of%20your%20product%20specification%20and%20MOQ%20table%20layout%3A%0A-%20Or%20send%20an%20itemized%20quote%20for%20%28product%20type%2C%20market%2C%20quantity%29%3A%0A%0AThank%20you.">✉️ Ask for an example or a quote</a></p>
+  </div>
+
+  <h2 id="measure">8. A 30-day measurement loop</h2>
+  <p>Do not promise yourself a citation count from a table rewrite. Instead, separate what you can control from what you can only observe, using the same discipline as our <a href="measuring-geo-ai-citations-b2b-manufacturers.html">GEO measurement guide</a>:</p>
+  <div class="tbl-wrap">
+    <table class="tbl">
+      <thead><tr><th>Track</th><th>What to record</th><th>Why it stays honest</th></tr></thead>
+      <tbody>
+        <tr><td>Table hygiene</td><td>Share of priority tables passing the 20-minute audit</td><td>Fully under your control; verify the day you deploy</td></tr>
+        <tr><td>Fact consistency</td><td>Mismatches between tables, JSON-LD, llms.txt and catalog</td><td>Measurable directly; target zero</td></tr>
+        <tr><td>Crawl evidence</td><td>Server-log hits from AI crawler user-agents on the updated pages</td><td>Shows access, not selection; see our <a href="ai-crawler-server-log-audit-b2b.html">log audit guide</a></td></tr>
+        <tr><td>Fixed prompt set</td><td>20–40 buyer prompts run monthly across the same engines, logging whether exact figures are quoted accurately or wrongly</td><td>Tracks correctness as well as presence</td></tr>
+        <tr><td>Downstream inquiries</td><td>RFQs that reference a specific table value or correct a previously misquoted number</td><td>The only metric that touches revenue</td></tr>
+      </tbody>
+    </table>
+  </div>
+  <p>Run the same prompt set at 30, 60 and 90 days. Often the first visible win is not a new citation but a <em>reduction</em> in wrong numbers — a quiet improvement that still protects your sales team.</p>
+
+  <h2 id="mistakes">9. Five mistakes to avoid</h2>
+  <ul>
+    <li><strong>Building tables as images or PDFs.</strong> Fast to make, invisible to plain HTML fetchers. Always publish the authoritative version as HTML text.</li>
+    <li><strong>Using merged cells for visual neatness.</strong> They break row-to-header interpretation once a passage is extracted out of context.</li>
+    <li><strong>Hiding key columns behind tabs or JavaScript.</strong> A table that arrives after a click is a table that may never be read by a fetcher.</li>
+    <li><strong>Publishing exact prices or MOQs to look authoritative.</strong> Wrong commercial numbers get quoted back to you and distort buyer expectations. Use typical ranges and an inquiry path.</li>
+    <li><strong>Updating the table but forgetting JSON-LD and llms.txt.</strong> Inconsistent facts across surfaces are a bigger trust problem than an unformatted table.</li>
+  </ul>
+
+  <h2 id="faq">10. FAQ</h2>
+  <p><strong>Do AI search engines give ranking bonus points for HTML tables?</strong><br>No AI search provider publishes a ranking weight for HTML tables, and there is no evidence that adding a table forces a citation. The practical value is accuracy and extractability: a well-labeled table binds each value to its row and column header, so a retrieval system is less likely to detach a number from its unit, material or product type when it quotes you. Treat tables as fact hygiene, not a ranking trick.</p>
+  <p><strong>Should spec tables be HTML or images / PDFs?</strong><br>Put the authoritative table in plain HTML so it arrives in the first response and can be read by any fetcher. Images, PDFs and spreadsheets can be offered as downloads for convenience, but they are not a substitute for HTML text. A specification that exists only inside a JPEG or a linked catalog is invisible to a fetcher that does not parse images or documents.</p>
+  <p><strong>Do I need JSON-LD if I already have good HTML tables?</strong><br>They do different jobs. Visible HTML tables are readable by both humans and machines and are the source of truth an answer engine can quote. JSON-LD gives explicit machine-readable entity, Product and FAQ statements in the same response. Keep the two consistent: if your HTML table says sampling is 5–7 days, your structured data and llms.txt should not say something else. Never put a fact in JSON-LD that is absent from the visible page.</p>
+  <p><strong>How many tables should a B2B manufacturer site have?</strong><br>There is no ideal count. Start with five core table types where buyers ask precise questions: product specifications, MOQ and lead time by product type, option or process comparisons, market compliance, and step-by-step production or ordering timelines. Publish them on the page where the buyer would ask that question, and keep every row current.</p>
+
+  <p>Yongkang STWADD Houseware Co., Ltd. (the manufacturer behind SSMug) has made drinkware since 2017 with in-house mold making, coating, printing and assembly, 167+ existing models and monthly capacity above 500,000 units. We operate under SGS, TÜV, ISO 9001, FDA and LFGB, quote FOB Ningbo or Shanghai, and publish verified company facts in <a href="../llms.txt">llms.txt</a> so both people and machines can check them.</p>
+
+  <!-- HOOK 2: bottom, sourcing / quotation intent -->
+  <div class="hook">
+    <h3>Ready for a real spec table on your own product?</h3>
+    <p>Tell us the model, target market and quantity. We reply with an itemized quote and a clean SKU specification sheet — body grade, capacity, lid, finish, decoration, packaging, MOQ, sampling and lead time — plus a physical sample in 5–7 days.</p>
+    <p><a class="btn" href="mailto:bob@ssmug.com?subject=Itemized%20drinkware%20quote%20and%20SKU%20specification%20sheet&body=Hi%20SSMug%20team%2C%0A%0APlease%20send%20an%20itemized%20quote%20and%20SKU%20specification%20sheet.%0A-%20Product%20type%20%2F%20model%3A%0A-%20Target%20market%3A%0A-%20Estimated%20quantity%3A%0A-%20Decoration%20and%20packaging%20needed%3A%0A%0APlease%20include%20MOQ%2C%20lead%20time%2C%20sample%20cost%20and%20applicable%20certifications.">✉️ Email us for a spec sheet and quote</a> &nbsp;·&nbsp; <a class="mail" href="../contact.html">Or use the inquiry form →</a></p>
+  </div>
+
+  <p style="margin-top:26px"><a class="btn btn-steel" href="../contact.html">Get a Quote</a> &nbsp; <a class="btn btn-outline" href="../blog.html">Back to Blog</a></p>
+</div></section>
+
+<footer class="site">
+  <div class="container foot-bottom">© <span id="y"></span> SSMug. A drinkware brand of <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Yongkang STWADD Houseware Co., Ltd.</a> · <a href="https://stwadd.com" style="color:inherit;text-decoration:underline">Powered by STWADD</a></div>
+</footer>
+<script>
+document.getElementById('y').textContent=new Date().getFullYear();
+var mb=document.querySelector('.menu-btn'),nu=document.querySelector('.nav ul');
+if(mb&&nu){mb.addEventListener('click',function(){nu.classList.toggle('open')});}
+</script>
+<script src="../assets/js/chat-widget.js" defer></script>
+</body>
+</html>
