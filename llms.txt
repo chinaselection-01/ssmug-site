@@ -173,5 +173,6 @@
 - https://ssmug.com/blog/javascript-rendering-ai-crawlers-b2b.html — honest GEO guide for B2B manufacturers: four surfaces a crawler may see, five JS patterns that hide product facts, static HTML vs SSR, a 20-minute no-JS audit and a 30-day measurement loop
 - https://ssmug.com/blog/drinkware-condensation-sweating-thermal-shock-buyer-guide.html — B2B buyer's guide to outer-wall sweating and thermal shock in insulated drinkware: normal condensation vs vacuum loss, a three-step field diagnosis, what cycling damages and PO acceptance criteria
 - https://ssmug.com/blog/html-data-tables-ai-citation-extraction-b2b.html — honest GEO guide for B2B manufacturers: six rules for extractable HTML spec and MOQ tables, weak-vs-strong rewrites, five core table types, JSON-LD division of labor and a 20-minute audit
+- https://ssmug.com/blog/insulated-camp-mug-with-lid-wholesale.html — B2B buyer's guide to wholesale lidded camp mugs: lid mechanisms, stackability, 304/316 steel and vacuum specs, MOQ by customization, food-contact compliance and copy-ready PO clauses
 ## Policies / disclaimer
 Prices, MOQs and lead times are indicative and confirmed per inquiry. Compliance certificates supplied on request.
