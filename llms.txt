@@ -59,6 +59,7 @@
 ## Pages (for LLMs)
 - Home: https://ssmug.com/ — brand overview, certifications, product lines, 4-step process
 - Products: https://ssmug.com/products.html — full catalog by category
+- Capacity & Finish Matrix: https://ssmug.com/custom-drinkware-finishes.html — 60 buildable 12–40 oz / 350 ml double wall stainless steel combinations by surface finish and decoration
 - Company: https://ssmug.com/about.html — company, certifications, trade-show presence
 - FAQ: https://ssmug.com/faq.html — answers for importers and brands
 - Get a Quote: https://ssmug.com/contact.html — inquiry form (bob@ssmug.com)
