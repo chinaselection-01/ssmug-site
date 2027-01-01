@@ -21,7 +21,7 @@
   'use strict';
 
   var FORM_CONFIG = {
-    web3forms: '',      // <- paste the Web3Forms access key here
+    web3forms: 'f9fdca0a-65a5-457d-a640-0d02d02bc229',      // <- paste the Web3Forms access key here
     formspree: '',      // <- paste the Formspree form id here
     worker: '',         // <- optional self-hosted archive endpoint
     email: 'bob@ssmug.com',
