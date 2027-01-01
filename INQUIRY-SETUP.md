@@ -1,7 +1,7 @@
 # 询盘表单（contact.html）上线说明
 
 > 目标：TikTok 主页 / 邮件推广 / Google 流量 进来的访客，**不用唤起邮件客户端**，直接在站上填表，询盘自动发到 **bob@ssmug.com** 你的邮箱。
-> 状态：**代码已完工并上线**。只差你 1 分钟操作（注册一个表单服务拿 key）就能真正收到询盘。
+> 状态：**已全链路启用并验证通过（2027-01-01）**。Web3Forms 已用 bob@ssmug.com 注册，表单绑定 `ssmug.com/contact.html`，免费版 250 条/月（每月 1 日重置），测试提交已成功入库并发到邮箱。
 
 ---
 
@@ -10,7 +10,7 @@
 | 能力 | 状态 |
 |---|---|
 | 访客在站内填表，不用开邮件客户端 | 已做好（`assets/js/inquiry.js` 接管提交） |
-| 询盘直达 bob@ssmug.com 邮箱 | **待你填 key**（下面一节，1 分钟） |
+| 询盘直达 bob@ssmug.com 邮箱 | **已启用**（Web3Forms 服务端直发，浏览器端实测通过） |
 | 提交成功/失败都有明确提示，不静默失败 | 已做好 |
 | 知道询盘来自哪个渠道（TikTok/Google/邮件） | 已做好，每封询盘邮件带 `Channel:` 字段 |
 | 防垃圾提交（隐藏蜜罐 + 提交速度检测） | 已做好 |
@@ -21,28 +21,13 @@
 
 ---
 
-## 二、你要做的（1 分钟，免费）
+## 二、投递服务现状（已完成，不用再操作）
 
-**推荐：Web3Forms**（免费、不限条数、不用绑卡）
+**Web3Forms**：用 `bob@ssmug.com` 注册并建表单「SSMug Inquiry Form」，绑定域名 `ssmug.com/contact.html`，access key 已写入 `assets/js/inquiry.js` 的 `FORM_CONFIG.web3forms` 并上线。免费版每月 250 条（1 日重置），后台 https://app.web3forms.com 可查每条提交与来源行。
 
-1. 打开 https://web3forms.com ，用 **bob@ssmug.com** 注册
-2. 它会给你发一封邮件，邮件里有 **access key**（一串字符）
-3. 把 key 填进 `assets/js/inquiry.js` 顶部的 `FORM_CONFIG.web3forms`：
+2027-01-01 实测：线上联系页填表点 Send Inquiry → 前端显示「Your inquiry is in」→ Web3Forms 后台 Submissions 收到 1 条，主题 `SSMug inquiry [direct]`，邮件正文含 Channel / Referrer / Landing 等来源字段。
 
-```js
-var FORM_CONFIG = {
-    web3forms: '把这里换成你的access key',   // <- 改这一处
-    formspree: '',
-    ...
-};
-```
-
-4. 告诉我一声，我帮你提交推送（或者你自己 `git add -A && git commit -m "..." && git push`）
-
-**备选：Formspree**（免费 50 条/月）
-在 formspree.io 建表单拿 form id，填进 `FORM_CONFIG.formspree`（形如 `abcdwxyz`）。
-
-> 两个都填的话，Web3Forms 优先；一个都不填，表单仍然能提交，只是退回旧的邮件客户端方式。
+> 以后如果要换服务：Formspree 的 form id 填 `FORM_CONFIG.formspree`；两个都空时退回旧的邮件客户端方式。
 
 ---
 
