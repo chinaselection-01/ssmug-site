@@ -93,7 +93,7 @@
       <li><a href="#wiring">What to put in the first HTML response</a></li>
       <li><a href="#measure">A 30-day measurement loop</a></li>
       <li><a href="#mistakes">Five mistakes to avoid</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#faq">FAQ: JavaScript Rendering and AI Crawlers</a></li>
     </ol>
   </div>
 
@@ -124,7 +124,7 @@
   </figure>
 
   <h2 id="patterns">3. Five JS patterns that hide B2B facts</h2>
-  <p>These are the patterns that most often turn a real factory into an invisible one in AI answers:</p>
+  <p>The five JavaScript patterns below are the ones that most often turn a real factory into an invisible one in AI answers:</p>
   <ul>
     <li><strong>Client-side-only product specs.</strong> A single-page app fetches product data from an API after load. The HTML shell has a title and an empty container; no grade, capacity, MOQ or lead time exists in the first response.</li>
     <li><strong>Tabs and accordions populated on click.</strong> Certifications, compliance tables and packaging details live behind a tab that never gets clicked by a fetcher. If the text is not in the DOM at load — or better, in static HTML — it is effectively absent.</li>
@@ -203,7 +203,7 @@
     <li><strong>Treating rendering as a ranking hack.</strong> Complete HTML removes a technical barrier; clear, verified, corroborated facts are what earn a citation.</li>
   </ul>
 
-  <h2 id="faq">9. FAQ</h2>
+  <h2 id="faq">9. FAQ: JavaScript Rendering and AI Crawlers</h2>
   <p><strong>Do AI search crawlers execute JavaScript?</strong><br>No AI search provider publishes a guarantee that its crawler executes JavaScript on every page, and rendering behavior can differ by engine, by fetch path and over time. Some systems use rendering pipelines; others rely primarily on the initial HTML response. Treat client-side-only content as a real retrieval risk rather than betting on a renderer you cannot audit.</p>
   <p><strong>What is the difference between static HTML, SSR and client-side rendering for AI visibility?</strong><br>With static HTML or server-side rendering (SSR), the main text, product specifications and JSON-LD arrive in the first HTTP response, so any crawler gets them without running scripts. With client-side rendering, a bare HTML shell is served and content appears only after JavaScript runs and often after an API call. For AI retrieval, the first group removes an avoidable variable.</p>
   <p><strong>How can I check whether my product facts exist in the raw HTML?</strong><br>Fetch the URL with a plain HTTP client such as curl or open View Source in the browser, then search for a distinctive product phrase, a numeric specification and the JSON-LD script block. If those strings are missing from the raw response and only appear in the browser's rendered DOM, they depend on JavaScript execution. A 20-minute check across key page types is enough to find the pattern.</p>

@@ -123,7 +123,7 @@
   </div>
 
   <h2 id="org">3. Organization + sameAs</h2>
-  <p>This is the anchor of your entire entity. It defines your factory as a recognized organization and links it to your other verified profiles (the <code>sameAs</code> array). Consistency of the legal name across these links is what lets an engine merge mentions of "SSMug", "STWADD" and your listings into one entity.</p>
+  <p>The Organization schema with a sameAs array is the anchor of your entire entity. It defines your factory as a recognized organization and links it to your other verified profiles (the <code>sameAs</code> array). Consistency of the legal name across these links is what lets an engine merge mentions of "SSMug", "STWADD" and your listings into one entity.</p>
   <pre><code>&lt;script type="application/ld+json"&gt;
 {
   "@context": "https://schema.org",
@@ -244,7 +244,7 @@
   </div>
   <p>Structured data works best as part of a system: pair it with an <code>llms.txt</code> that states your verified company facts, and a <code>sitemap.xml</code> that helps crawlers discover every page. Schema is the per-page label; those two are the site-level map.</p>
 
-  <h2 id="faqsec">9. FAQ</h2>
+  <h2 id="faqsec">9. FAQ: Structured-Data Cookbook for Manufacturers</h2>
   <p><strong>Does adding schema guarantee my factory appears in AI answers?</strong><br>No. Schema is a clarity signal, not a ranking bribe. It makes your facts machine-readable so engines can verify and quote them, but the underlying content must be accurate, specific and trustworthy. Treat schema as the label on the jar, not the food inside.</p>
   <p><strong>JSON-LD or microdata for a manufacturer site?</strong><br>Use JSON-LD. It lives in a script tag, is easier to maintain, validates cleanly in Google's Rich Results Test, and is the format Google and most AI crawlers expect. Microdata is harder to keep consistent across a large catalog.</p>
   <p><strong>Which schema gives the biggest GEO payoff?</strong><br>Organization (your identity + sameAs links) and FAQPage (the questions buyers actually ask) deliver the most reusable value, because they define who you are and answer natural-language queries directly. Product + Offer matter most on individual product pages.</p>

@@ -114,7 +114,7 @@
   </figure>
 
   <h2 id="rules">3. Six rules for extractable tables</h2>
-  <p>These rules are engineering habits, not secrets. They apply equally to product specs, MOQ tiers, compliance matrices and process timelines.</p>
+  <p>The six rules in this section are engineering habits, not secrets. They apply equally to product specs, MOQ tiers, compliance matrices and process timelines.</p>
   <ol>
     <li><strong>Use real <code>&lt;table&gt;</code> markup with <code>&lt;thead&gt;</code> and <code>&lt;th&gt;</code> headers.</strong> A grid drawn with CSS divs, or a screenshot of a spreadsheet, has no column semantics. Use native HTML table elements and a <code>&lt;caption&gt;</code> or a heading right above that states what the table covers.</li>
     <li><strong>Put units and conditions in the header, not only in the cells.</strong> "MOQ (pcs / SKU, ODM stock shape)" beats repeating "pcs" in twenty cells. If a condition applies to the whole table — for example "indicative industry ranges, confirmed per inquiry" — state it in the caption or the sentence immediately before the table.</li>
@@ -214,7 +214,7 @@
     <li><strong>Updating the table but forgetting JSON-LD and llms.txt.</strong> Inconsistent facts across surfaces are a bigger trust problem than an unformatted table.</li>
   </ul>
 
-  <h2 id="faq">10. FAQ</h2>
+  <h2 id="faq">10. FAQ: HTML Data Tables as AI Citation Units</h2>
   <p><strong>Do AI search engines give ranking bonus points for HTML tables?</strong><br>No AI search provider publishes a ranking weight for HTML tables, and there is no evidence that adding a table forces a citation. The practical value is accuracy and extractability: a well-labeled table binds each value to its row and column header, so a retrieval system is less likely to detach a number from its unit, material or product type when it quotes you. Treat tables as fact hygiene, not a ranking trick.</p>
   <p><strong>Should spec tables be HTML or images / PDFs?</strong><br>Put the authoritative table in plain HTML so it arrives in the first response and can be read by any fetcher. Images, PDFs and spreadsheets can be offered as downloads for convenience, but they are not a substitute for HTML text. A specification that exists only inside a JPEG or a linked catalog is invisible to a fetcher that does not parse images or documents.</p>
   <p><strong>Do I need JSON-LD if I already have good HTML tables?</strong><br>They do different jobs. Visible HTML tables are readable by both humans and machines and are the source of truth an answer engine can quote. JSON-LD gives explicit machine-readable entity, Product and FAQ statements in the same response. Keep the two consistent: if your HTML table says sampling is 5–7 days, your structured data and llms.txt should not say something else. Never put a fact in JSON-LD that is absent from the visible page.</p>

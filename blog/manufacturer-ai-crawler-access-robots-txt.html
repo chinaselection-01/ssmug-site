@@ -93,7 +93,7 @@
       <li><a href="#beyond">Beyond robots.txt: server blocks and render traps</a></li>
       <li><a href="#verify">Verify your content is actually crawlable</a></li>
       <li><a href="#cadence">Cadence and monitoring</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#faq">FAQ: Allowing AI Crawlers: robots.txt Rules That Make or Break Your</a></li>
     </ol>
   </div>
 
@@ -202,7 +202,7 @@ Disallow: /cgi-bin/
   </ul>
   <p>Pair this access work with the content and schema tactics covered in the other GEO guides on this blog — crawl access gets you in the room, but citable, factual, well-structured content is what gets you quoted.</p>
 
-  <h2 id="faq">9. FAQ</h2>
+  <h2 id="faq">9. FAQ: Allowing AI Crawlers: robots.txt Rules That Make or Break Your</h2>
   <p><strong>Will allowing AI crawlers hurt my Google search ranking?</strong><br>No. Google's regular web indexer is Googlebot; Google-Extended is the separate token for Gemini and AI Overviews. Allowing Google-Extended does not change how Googlebot ranks your pages. The two are controlled independently, so you can keep classic SEO intact while opting into AI visibility.</p>
   <p><strong>Is it safe to let AI crawlers read my product specs and prices?</strong><br>For a B2B manufacturer the answer is usually yes — your public catalog, specs and prices are already indexed by Googlebot and visible to competitors. Letting AI engines read the same public content is what makes them cite you. Keep truly sensitive material (internal docs, customer lists) off the public site entirely rather than trying to hide it behind robots.txt.</p>
   <p><strong>How do I check whether my site is actually crawlable by AI bots?</strong><br>Start with your robots.txt: confirm none of the AI tokens are Disallowed. Then fetch key pages with each crawler's user-agent (for example, curl with a GPTBot or Google-Extended user-agent) and confirm a 200 response with fully rendered HTML, not a 401, 403 or a near-empty JavaScript shell. Server logs that show the tokens appearing are the final proof.</p>

@@ -91,13 +91,13 @@
       <li><a href="#images">Product photos without the weight</a></li>
       <li><a href="#facts">Fast pages and parseable facts</a></li>
       <li><a href="#sprint">A 30-day technical sprint</a></li>
-      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#faq">FAQ: Core Web Vitals and AI Citations</a></li>
     </ol>
   </div>
 
   <p class="lead">A lot of GEO advice treats site speed as a secret ranking factor for ChatGPT, Perplexity and Gemini. That claim is not supported by public evidence. No AI engine has published Core Web Vitals as a citation weight. What is supported is more mundane and more useful: an AI system can only cite facts it successfully fetched, rendered and understood. A page that takes too long, ships megabytes of uncompressed images, or hides its specifications behind client-side scripts gives the crawler less to quote. Speed work is reliability work.</p>
 
-  <h2 id="honest">1. What the metrics measure, and what they do not</h2>
+  <h2 id="honest">1. What Core Web Vitals Metrics Measure, and What They Do Not</h2>
   <p>Core Web Vitals are Google's user-experience metrics. Largest Contentful Paint, or LCP, measures when the biggest visible element finishes loading. Interaction to Next Paint, or INP, measures responsiveness after a user acts. Cumulative Layout Shift, or CLS, measures how much the layout jumps around while loading. Google's published "good" thresholds are an LCP of 2.5 seconds or less, an INP of 200 milliseconds or less, and a CLS of 0.1 or less.</p>
   <p>Those thresholds come from search, not from AI citation research. Be careful with anyone who says otherwise. The defensible position is this: good Core Web Vitals correlate with pages that are lightweight, stable and quick to parse, and those properties help every automated reader. They do not guarantee a citation, and a slow page is not automatically invisible. They are a baseline you should clear before spending effort on more speculative GEO tactics.</p>
 
@@ -179,7 +179,7 @@
   </div>
   <p>Common mistakes are easy to spot once you know them: optimizing the homepage while ignoring product templates, chasing a perfect lab score while ignoring field data, adding more scripts to "fix" a problem created by scripts, and changing the theme without re-checking whether the structured data survived. Keep the sprint boring and repeatable. The goal is a site where the facts are always present, always fast and always consistent.</p>
 
-  <h2 id="faq">7. FAQ</h2>
+  <h2 id="faq">7. FAQ: Core Web Vitals and AI Citations</h2>
   <p><strong>Do Core Web Vitals directly affect AI citations?</strong><br>There is no public confirmation that AI engines use Core Web Vitals as a citation factor. Google has confirmed them as a search ranking signal, and AI engines have not published them as a scoring input. What is well established is that a crawler must fetch and parse a page before it can quote anything: slow, oversized or JavaScript-only pages make that harder. Treat the metrics as a reliability baseline, not a ranking trick.</p>
   <p><strong>Should product specifications be rendered with JavaScript?</strong><br>No. Put specifications, price ranges, certifications and FAQ answers in server-rendered HTML. Use JavaScript for enhancement only. If a fact only appears after a script runs, some crawlers will never see it.</p>
   <p><strong>How do I compress product photos without losing detail?</strong><br>Use WebP or AVIF, serve responsive sizes with srcset, declare intrinsic width and height, lazy-load images below the fold, and keep the first product image both eager and compressed.</p>
