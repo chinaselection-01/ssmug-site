@@ -13686,6 +13686,70 @@ Demo mode stores on this device only. Wire a backend (see comments) to make prof
 © SSMug. A drinkware brand of Yongkang STWADD Houseware Co., Ltd. · Powered by STWADD
 
 ========================================================================
+URL: https://ssmug.com/color-finder.html
+========================================================================
+Pantone Color Finder & Swatch Book | C & U Series | SSMug
+Skip to content
+Free Tool · Custom Drinkware Color Selection
+Pantone Color Finder & Swatch Book
+Look up a Pantone C (Coated) or U (Uncoated) code and see its color instantly, or pick any hex color to find the closest Pantone reference. Built for brand owners and importers selecting custom water bottle, tumbler and mug colors with our Yongkang factory.
+Browse the swatches
+Match a hex color
+Read the Pantone matching buyer's guide →
+Important note on color accuracy: Pantone® color values shown here are unofficial, approximate screen representations compiled from public color libraries. Pantone does not publish official RGB/HEX values. Monitor settings, lighting and material (coated vs uncoated paper, stainless steel powder coat, spray paint or plastic) all shift the final look. Always confirm against a physical Pantone swatch and a physical production sample before placing an order. "Pantone" is a trademark of Pantone LLC; SSMug is not affiliated with Pantone.
+1 · Browse and search the Pantone C and U color card library
+Type a code such as 186 or 2935 , a color name such as red , or a hex value such as #c41e3a . Click any swatch to inspect its HEX and RGB values and add it to the comparison tray.
+C · Coated
+U · Uncoated
+Clear
+—
+Sort: color number
+Sort: hue spectrum
+2 · Find the closest Pantone code from any hex color
+Enter a hex value, use the color picker, sample a pixel from an image, or pick a color straight from your screen. SSMug's color finder ranks the nearest Pantone C and U matches using perceptual color difference (CIEDE2000).
+Your color
+#C41E3A
+Pick from screen
+Pick from image
+"Pick from screen" works in Chrome or Edge over HTTPS. Image sampling opens a local image file so you can click any point to grab its color.
+Click anywhere on the image to sample that pixel's color.
+C series
+U series
+Find closest Pantone →
+Closest matches
+Enter or pick a color, then click "Find closest Pantone".
+3 · How SSMug confirms custom drinkware colors before production
+A Pantone code starts the conversation; a physical approved sample closes it. Our Yongkang factory handles powder coating, spray painting, logo printing and assembly in-house for stainless steel bottles, tumblers, mugs and lunch boxes.
+1 · Shortlist colors
+Collect up to eight Pantone codes in the comparison tray above and send them with your model, estimated quantity and target market. Stock powder-coat colors usually carry the standard MOQ for the chosen model.
+2 · Approve a lab-dip panel
+SSMug prepares a lab-dip against the selected powder coat or paint system and checks the dried panel under standard lighting. A custom lab-dip adds sampling time and may require a dedicated coating batch.
+3 · Match each production batch
+After you approve the panel, our factory keeps the formulation and checks each production batch against that approved sample. For the full cost, MOQ and color-fastness details, read our Pantone color matching guide for buyers .
+Frequently asked questions about Pantone color cards for custom drinkware
+Are the Pantone HEX values in this color finder official?
+No. Pantone does not publish official RGB or HEX values. The color values in this swatch book are unofficial, approximate screen representations compiled from public color libraries. Confirm every color against a physical Pantone swatch and a physical production sample before placing an order.
+What is the difference between Pantone C and Pantone U series for drinkware?
+Pantone C stands for Coated (printed on coated paper) and Pantone U stands for Uncoated (printed on uncoated paper). Stainless steel powder coating, spray painting and plastic parts do not absorb ink the way paper does, so neither series matches a metal surface exactly. Buyers usually use the C series as the starting reference and confirm the final shade on a lab-dip or production sample.
+How does SSMug match a Pantone color on stainless steel bottles and tumblers?
+SSMug starts from your Pantone code or physical swatch, makes a lab-dip against the selected powder coat or paint system, and checks the dried panel under standard lighting. After you approve the panel, our Yongkang factory keeps the formulation and checks each production batch against that approved sample.
+Can I send several Pantone codes from the color book for one quote?
+Yes. Click any swatch, choose Add to compare, and collect up to eight colors in the comparison tray. The tray can export the code list by email or WhatsApp to bob@ssmug.com, together with the bottle model, estimated quantity and target market, so we can quote stock colors and custom lab-dip options.
+Does a Pantone color code change MOQ or lead time for custom drinkware?
+A stock powder-coat color usually carries the standard MOQ for that model. A custom lab-dip color adds sampling time and may carry a higher MOQ because the coating batch must be dedicated to your order. SSMug confirms the exact MOQ, sampling days and color charges per project before production starts.
+Send a color inquiry See finishes and printing options
+Compare selected:
+Email colors
+WhatsApp
+Copy list
+Clear
+×
+—
+Copy HEX
+Copy RGB
+＋ Add to compare
+
+========================================================================
 URL: https://ssmug.com/custom-drinkware-finishes.html
 ========================================================================
 Custom Double Wall Stainless Steel Drinkware by Capacity, Finish & Printing | SSMug
@@ -14138,4 +14202,4 @@ Returning to reader in 4s…
 Powered by STWADD · Social Bottle check-in terminal
 
 
-<!-- Corpus: 125 pages / 1230829 bytes; see sitemap.xml for full URL list. -->
+<!-- Corpus: 126 pages / 1236216 bytes; see sitemap.xml for full URL list. -->
