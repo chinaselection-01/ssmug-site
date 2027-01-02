@@ -8,7 +8,7 @@ four hard checks before writing, and registers the page in five indexes.
 Usage:
   python3 geo-pipeline/render_buyer_page.py geo-pipeline/pages/SS-001.json
 
-Four checks (any fail -> abort, no file written):
+Five checks (any fail -> abort, no file written):
   1. REDLINE word blacklist (company-identity red lines)
   2. Internal link existence (all local href targets must exist)
   3. JSON-LD parse (all blocks must be valid JSON)
@@ -172,7 +172,7 @@ def build_html(d, today):
         '  <ul>\n' + anchors + '  </ul>\n'
     )
 
-    faq_html = '  <h2 id="faq">FAQ</h2>\n' + "".join(
+    faq_html = '  <h2 id="faq">Frequently asked buyer questions</h2>\n' + "".join(
         '  <p><strong>%s</strong><br>%s</p>\n' % (esc(f["q"]), esc(f["a"])) for f in d["faqs"])
 
     rel_html = ""
@@ -366,6 +366,36 @@ def main():
     words = len(body.split())
     if words < 850:
         raise SystemExit("CHECK 4 FAILED — %d words < 850" % words)
+
+    # CHECK 5: H2 self-containment (GEO passage retrieval)
+    #  - H2 must not be a bare generic word (FAQ / Overview / ...)
+    #  - H2 must not contain bare it/they deixis
+    #  - first sentence after each H2 must not open with a deixis pronoun + verb
+    h2s = re.findall(r"<h2[^>]*>(.*?)</h2>", page_html, re.S | re.I)
+    GENERIC_H2 = {"faq", "overview", "features", "benefits", "introduction",
+                  "conclusion", "details", "about us", "more", "other"}
+    DEICTIC_H2 = re.compile(r"\bit\b", re.I)  # bare "it" in a heading is always ambiguous; "they" usually anchors a plural noun already in the heading
+    IT_REFLEXIVE = re.compile(r"\b(?:use|using|measure|prove|lift|replace|deploy) it\b|\bit (?:sells|works|pays)\b", re.I)  # "it" referring back to the heading's own subject is self-contained
+    PRONOUN_LEAD = re.compile(
+        r"^\s*(This|These|It|They|That|Such)\s+"
+        r"(is|are|was|were|will|can|needs|belongs|does|commonly|usually|typically|often|means|matters|works)\b",
+        re.I)
+    problems = []
+    for m2 in re.finditer(r"<h2[^>]*>(.*?)</h2>(.*?)(?=<h2|<footer|$)", page_html, re.S | re.I):
+        h2_text = " ".join(re.sub(r"<[^>]+>", " ", m2.group(1)).split())
+        if h2_text.strip().lower() in GENERIC_H2:
+            problems.append("generic H2: " + h2_text)
+        if DEICTIC_H2.search(h2_text) and not IT_REFLEXIVE.search(h2_text):
+            problems.append("deictic H2: " + h2_text)
+        pm = re.search(r"<p[^>]*>(.*?)(?=<ul|<ol|<table|</p)", m2.group(2), re.S | re.I)
+        if pm:
+            first_p = " ".join(re.sub(r"<[^>]+>", " ", pm.group(1)).split())
+            sent = re.match(r"^(.{5,240}?[.!?])\s", first_p)
+            sent = sent.group(1) if sent else first_p[:240]
+            if PRONOUN_LEAD.match(sent):
+                problems.append("deictic first sentence after '%s': %s" % (h2_text[:40], sent[:90]))
+    if problems:
+        raise SystemExit("CHECK 5 FAILED — H2 self-containment: " + " | ".join(problems[:6]))
 
     # All checks passed -> write page
     out_path = os.path.join(ROOT, d["slug"])
